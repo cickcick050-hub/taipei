@@ -1,0 +1,5779 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          121.5606342,
+          25.0583745
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-26T02:39:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=4149750161145189975",
+        "location": {
+          "address": "No. 1號, Lane 6, Xinzhong St, Jieshou Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "財神台南担仔面"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5101018,
+          25.0600332
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-26T02:37:36Z",
+        "google_maps_url": "http://maps.google.com/?cid=18008034573362048088",
+        "location": {
+          "address": "No. 33號, Anxi St, 大同區 Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Brush&Green"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5117471,
+          25.0580602
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-26T02:36:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=16142157327389167307",
+        "location": {
+          "address": "No. 202, Guisui St, Yanping Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "意麺王"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5107830,
+          25.0564690
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-26T02:35:01Z",
+        "google_maps_url": "http://maps.google.com/?cid=550165490109727866",
+        "location": {
+          "address": "No. 34號, Minle St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "地衣荒物 Earthing Way"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.6835591,
+          24.1378350
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-20T13:08:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=3542125126162041076",
+        "location": {
+          "address": "400 台湾 Taichung City, Central District, Lüchuan Village, Zhongshan Rd, 20號2樓",
+          "country_code": "TW",
+          "name": "酔月楼台湾菜"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.6496667,
+          24.1510278
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-20T12:09:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=14706669023835644569",
+        "location": {
+          "address": "No. 106號, Section 2, Gongyi Rd, Gouqian Village, Nantun District, Taichung City, 台湾 408",
+          "country_code": "TW",
+          "name": "無為草堂"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5006938,
+          25.0323940
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-20T11:19:27Z",
+        "google_maps_url": "http://maps.google.com/?cid=7171682373251826352",
+        "location": {
+          "address": "No. 11號, Wanda Rd, Dingshuo Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "天天来海鮮熱炒"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5017420,
+          25.0329804
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-13T05:50:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=1150036638373299967",
+        "location": {
+          "address": "No. 138號, Bangka Blvd, Dingshuo Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "萬華仙草冰燒仙草"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5056863,
+          25.0288295
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-13T05:47:27Z",
+        "google_maps_url": "http://maps.google.com/?cid=2189386220912764175",
+        "location": {
+          "address": "No. 9, Lane 309, Section 2, Zhonghua Rd, Zhongqin Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "来来水餃店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5176303,
+          25.0030020
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-13T05:43:49Z",
+        "google_maps_url": "http://maps.google.com/?cid=9380976605548638762",
+        "location": {
+          "address": "No. 456號, Zhongzheng Rd, Dehe Village, Yonghe District, New Taipei City, 台湾 234",
+          "name": "品皇咖啡食品"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5453282,
+          25.0574647
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-13T05:26:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=9047894646477950333",
+        "location": {
+          "address": "No. 118號, Section 3, Minsheng E Rd, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "杭州小籠湯包 民生東路店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5159015,
+          25.0501731
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T10:40:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=16195009235707519969",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, 建明里華陰街149號",
+          "country_code": "TW",
+          "name": "古早味氷/素面線"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5157375,
+          25.0502701
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T10:29:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=4370539020786510053",
+        "location": {
+          "address": "No. 157號, Huayin St, Jianming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "華陰街無名面店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5469832,
+          25.0452904
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T10:20:28Z",
+        "google_maps_url": "http://maps.google.com/?cid=11366981156611272927",
+        "location": {
+          "address": "No. 73號, Section 4, Civic Blvd, Fucheng Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "庄頭豆花担"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5520347,
+          25.0597184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T10:04:46Z",
+        "google_maps_url": "http://maps.google.com/?cid=5530164695499370886",
+        "location": {
+          "address": "No. 102號, Fujin St, Jingzhong Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "but. we love butter"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5532677,
+          25.0577416
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T10:03:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=17757976803138439213",
+        "location": {
+          "address": "No. 3號, Alley 1, Lane 80, Section 4, Minsheng E Rd, Dongchang Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "開門茶堂"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4228190,
+          25.0224400
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T08:36:35Z",
+        "google_maps_url": "http://maps.google.com/?cid=12785050465535870459",
+        "location": {
+          "address": "Siwei Rd, Xinzhuang District, New Taipei City, 台湾 242",
+          "country_code": "TW",
+          "name": "新荘四維市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5554396,
+          25.0274799
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T08:25:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=14322262167542481200",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Fazhi Village, Lane 171, Tonghua St, 40號1樓",
+          "country_code": "TW",
+          "name": "明月湯包"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5298145,
+          25.0518773
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T08:08:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=7902364022092742743",
+        "location": {
+          "address": "No. 56號, Section 2, Nanjing E Rd, Xingya Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "一沐日 吉林南京店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5573831,
+          25.0200630
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T08:01:40Z",
+        "google_maps_url": "http://maps.google.com/?cid=4266412713323089882",
+        "location": {
+          "address": "110 台湾 Taipei City, Xinyi District, Lizhong Village, 和平東路三段377號1樓",
+          "country_code": "TW",
+          "name": "雞窩餐廳"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5353060,
+          25.0253020
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T08:00:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=17503354507984568234",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Longmen Village, Lane 11, Section 3, Xinsheng S Rd, 2號1樓",
+          "name": "Kamaro'an House"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5420940,
+          25.0376349
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T08:00:12Z",
+        "google_maps_url": "http://maps.google.com/?cid=15182776454558096428",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, He'an Village, Section 3, Ren'ai Rd, 142號1樓",
+          "country_code": "TW",
+          "name": "HAY Taipei Store"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5520863,
+          25.0388239
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T07:57:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=4901833457977212161",
+        "location": {
+          "address": "No. 28號, Alley 4, Lane 345, Section 4, Ren'ai Rd, Jianlun Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "libreadry 巣屋"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4720930,
+          25.0056419
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T07:55:08Z",
+        "google_maps_url": "http://maps.google.com/?cid=12471978697474785225",
+        "location": {
+          "address": "No. 23號, Juguang Rd, Ruisui Village, Zhonghe District, New Taipei City, 台湾 235",
+          "country_code": "TW",
+          "name": "福州乾拌面"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5124838,
+          25.0540466
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-03T10:43:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=13705980949359413955",
+        "location": {
+          "address": "No. 181號, Nanjing W Rd, Zhaoyang Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "生元藥局"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5525096,
+          25.0592326
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-03T10:22:07Z",
+        "google_maps_url": "http://maps.google.com/?cid=16969600844615223298",
+        "location": {
+          "address": "No. 8號, Alley 6, Lane 97, Section 4, Minsheng E Rd, Jingzhong Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "琅茶本舗 Wolf Tea Shop + Gallery"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5816454,
+          25.0435795
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-03T10:17:55Z",
+        "google_maps_url": "http://maps.google.com/?cid=11922475536766546575",
+        "location": {
+          "address": "110 台湾 Taipei City, Xinyi District, Dadao Village, Section 5 of Zhongxiao East RoadSection 5 of Zhongxiao E Rd, 786號1樓",
+          "country_code": "TW",
+          "name": "三角埔仙草"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5189585,
+          25.0573247
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-03T10:16:44Z",
+        "google_maps_url": "http://maps.google.com/?cid=17384344208407168741",
+        "location": {
+          "address": "No. 136號, Minsheng W Rd, Guangneng Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "双連円仔湯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4973344,
+          25.0351979
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-03T10:14:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=15346118089937632146",
+        "location": {
+          "address": "108 台湾 Taipei City, Wanhua District, Tangbu Village, 和平西路三段192號",
+          "country_code": "TW",
+          "name": "龍都冰果専業家"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-18T03:37:02Z",
+        "google_maps_url": "http://maps.google.com/?q=Huayin+St,+Taipei+City,+%E5%8F%B0%E6%B9%BE&ftid=0x3442a96da6add30f:0xee030ea4bf9b71f7",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2007170,
+          22.9990590
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-16T12:43:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=6946148075742424377",
+        "location": {
+          "address": "No. 413號, Section 2, Ximen Rd, Wutiaogang Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "豊収飯棹"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.1880093,
+          22.9885749
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-16T12:41:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=4846933130002145563",
+        "location": {
+          "address": "No. 309號, Section 1, Yonghua Rd, Daliang Village, West Central District, Tainan City, 台湾 70061",
+          "country_code": "TW",
+          "name": "VASO弘肉燥飯舗- 安平店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.7105830,
+          35.7327195
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-16T12:38:01Z",
+        "google_maps_url": "http://maps.google.com/?cid=16223095963298498277",
+        "location": {
+          "address": "日本、〒171-0021 東京都豊島区西池袋１丁目４２−１ 山田ビル 1階",
+          "country_code": "JP",
+          "name": "潮八碗隆江猪脚飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5223740,
+          25.0544016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-16T11:42:49Z",
+        "google_maps_url": "http://maps.google.com/?cid=5322316505095930375",
+        "location": {
+          "address": "No. 36之1號, Section 2, Zhongshan N Rd, Min'an Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "無老鍋 台北中山店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.6626972,
+          35.7214909
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T08:54:06Z",
+        "google_maps_url": "http://maps.google.com/?cid=150610676481324721",
+        "location": {
+          "address": "日本、〒165-0025 東京都中野区沼袋４丁目１−１７",
+          "country_code": "JP",
+          "name": "PADAO THAIFOOD（パァダオ タイフード）"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5492539,
+          25.0436126
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T06:51:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=6494314993600413851",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Jian'an Village, 敦化南路1段159號",
+          "name": "姜心比心"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5222702,
+          25.0507360
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T06:47:34Z",
+        "google_maps_url": "http://maps.google.com/?cid=14321255575209034690",
+        "location": {
+          "address": "No. 95號, Section 1, Zhongshan N Rd, Zhengde Village, Zhongshan District, Taipei City, 台湾 10446",
+          "country_code": "TW",
+          "name": "王徳伝茶荘台北本店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5564442,
+          25.0319409
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T06:45:29Z",
+        "google_maps_url": "http://maps.google.com/?cid=313838415741285812",
+        "location": {
+          "address": "No. 4號, Lane 278, Wenchang St, Tonghua Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "廣方圓茗茶"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5299453,
+          25.0329930
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T06:44:00Z",
+        "google_maps_url": "http://maps.google.com/?cid=3705499500264956274",
+        "location": {
+          "address": "No. 9號, Yongkang St, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "嶢陽茶行 台北永康店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5299341,
+          25.0331627
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T06:42:56Z",
+        "google_maps_url": "http://maps.google.com/?cid=6557415366489004764",
+        "location": {
+          "address": "No. 7-1號, Yongkang St, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Zenique Yongkang Flagship Store"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5098443,
+          25.0542118
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T06:40:24Z",
+        "google_maps_url": "http://maps.google.com/?cid=15576151344186853304",
+        "location": {
+          "address": "No. 8號, Lane 14, Section 1, Dihua St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "你好我好"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5424894,
+          25.0335904
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T01:27:10Z",
+        "google_maps_url": "http://maps.google.com/?cid=11072139710729366206",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, He'an Village, Section 3, Xinyi Road, 153號1樓",
+          "country_code": "TW",
+          "name": "不老松足湯台北信義行館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5309330,
+          25.0275240
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T01:22:48Z",
+        "google_maps_url": "http://maps.google.com/?cid=9232165426305100143",
+        "location": {
+          "address": "No. 12號, Lane 8, Qingtian St, 大安區 Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "青田茶館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5480392,
+          25.0458500
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T01:18:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=899557727782459421",
+        "location": {
+          "address": "No. 2號, Alley 7, Lane 100, Section 1, Dunhua S Rd, Fucheng Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "陳記百果園"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5428503,
+          25.0562070
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T01:14:24Z",
+        "google_maps_url": "http://maps.google.com/?cid=17322549037312854342",
+        "location": {
+          "address": "No. 73, Xing'an St, Longzhou Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "五湖豆漿"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5308394,
+          25.0303289
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-11T01:10:29Z",
+        "google_maps_url": "http://maps.google.com/?cid=15775969634094187540",
+        "location": {
+          "address": "No. 27號, Lane 47, Yongkang St, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "name": "彰藝坊ザンイファン"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2105948,
+          22.9890955
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-07T11:34:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=9369413823868204876",
+        "location": {
+          "address": "No. 12號, Section 1, Fuqian Rd, Kaishan Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "阿和肉燥飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2053302,
+          22.9949900
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-07T11:29:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=13907162205587811445",
+        "location": {
+          "address": "No. 57號, Gongyuan Rd, Chihkan Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "阿蓮牛肉湯台南公園店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2001547,
+          22.9943168
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-07T11:24:56Z",
+        "google_maps_url": "http://maps.google.com/?cid=3485806006087256055",
+        "location": {
+          "address": "No. 168, Section 1, Minsheng Rd, Nanmei Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "阿田水果店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2074439,
+          23.0015280
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-07T11:10:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=8387396375659946375",
+        "location": {
+          "address": "No. 98號, Gongyuan S Rd, Zhangxing Village, North District, Tainan City, 台湾 704",
+          "country_code": "TW",
+          "name": "西羅殿牛肉湯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.1992131,
+          22.9902570
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-07T11:03:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=2218708098623893957",
+        "location": {
+          "address": "No. 294號, Section 1, Fuqian Rd, Nanmei Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "清吉水果"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5155077,
+          25.0444531
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-07T10:59:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=1523229201588404630",
+        "location": {
+          "address": "No. 26-9, Xinyang St, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "果果香"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2077397,
+          22.9922064
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-05T11:25:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=1608259040270275116",
+        "location": {
+          "address": "No. 71號, Qingnian Rd, Chenghuang Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "蜜桃香楊桃湯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5054980,
+          25.0416930
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:37:07Z",
+        "google_maps_url": "http://maps.google.com/?cid=9174758354011532508",
+        "location": {
+          "address": "No. 47之1號, Neijiang St, Ximen Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "永富魚丸店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5021711,
+          25.0404022
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:32:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=10325707353587816424",
+        "location": {
+          "address": "No. 79號, Kangding Rd, Xinqi Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "Sixty Years of Dining"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5055810,
+          25.0416940
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:30:30Z",
+        "google_maps_url": "http://maps.google.com/?cid=16109646060832355521",
+        "location": {
+          "address": "No. 41號, Neijiang St, Ximen Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "西門麺店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5278240,
+          25.0345840
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:23:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=853884086493391101",
+        "location": {
+          "address": "No. 70號, Linyi St, Wenxiang Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "御牛殿麵食鍋物(東門店)"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5251710,
+          25.0593822
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:21:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=16787468903554512665",
+        "location": {
+          "address": "No. 410-9號, Linsen N Rd, Juye Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "巨林美而美"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5163829,
+          25.0454899
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:19:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=395519597774544120",
+        "location": {
+          "address": "No. 26-1, Xuchang St, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "老蔡水煎包"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5433359,
+          25.0297337
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:16:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=3431812040369392784",
+        "location": {
+          "address": "No. 102號, Section 2, Fuxing S Rd, Longzhen Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Yong He Soya Milk King (Da’an)"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5106827,
+          25.0573901
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T12:12:15Z",
+        "google_maps_url": "http://maps.google.com/?cid=16563392064532619916",
+        "location": {
+          "address": "No. 111號, Minle St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "永楽米苔目"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5324609,
+          25.0610309
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-04T11:50:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=10129184574897332639",
+        "location": {
+          "address": "No. 8號, Lane 330, Songjiang Rd, Xinsheng Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "良粟商号"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.3000978,
+          7.8315246
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T11:35:03Z",
+        "google_maps_url": "http://maps.google.com/?cid=909075903488075107",
+        "location": {
+          "address": "12 ３, Tambon Karon, เมือง Phuket 83100 タイ",
+          "country_code": "TH",
+          "name": "The Pad Thai Shop"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.3909338,
+          7.8858515
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T11:25:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=15882973731443766129",
+        "location": {
+          "address": "48/1 Dibuk Rd, Tambon Talat Yai, Mueang Phuket District, Phuket 83000 タイ",
+          "country_code": "TH",
+          "name": "ラヤレストラン"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5479306,
+          25.0417836
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T09:49:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=4471733103496006465",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Guangwu Village, Section 4, Zhongxiao E Rd, 97號B1樓",
+          "country_code": "TW",
+          "name": "紫琳蒸餃館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5544930,
+          25.0408020
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T09:46:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=4458855599058640709",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, 大安區 Yanji St, 110號1F",
+          "country_code": "TW",
+          "name": "Soy Milk Shop"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5478902,
+          25.0417877
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T09:41:34Z",
+        "google_maps_url": "http://maps.google.com/?cid=9431950476549538191",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Guangwu Village, Section 4, Zhongxiao E Rd, 97號B1",
+          "country_code": "TW",
+          "name": "美景紅油抄手"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5553156,
+          25.0388426
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T09:40:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=8650884244354020940",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Zhengsheng Village, Lane 308, Guangfu S Rd, 57號1 樓",
+          "country_code": "TW",
+          "name": "初炸小食店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5528288,
+          25.0395090
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T09:38:55Z",
+        "google_maps_url": "http://maps.google.com/?cid=10609044624442638801",
+        "location": {
+          "address": "No. 38, Lane 216, Section 4, Zhongxiao E Rd, Jianlun Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "東区粉円"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5485773,
+          25.0434072
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T09:37:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=2535418091161860714",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Guangwu Village, 敦化南路1段164號",
+          "country_code": "TW",
+          "name": "牛肉麵．雞湯 市民總店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.6516605,
+          35.7084761
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T21:44:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=14363994503628644409",
+        "location": {
+          "address": "あづまコーポ 102, Suginami koenjikita2, ２丁目-３５-１１ 高円寺北 杉並区 東京都 166-0002 日本",
+          "country_code": "JP",
+          "name": "nora"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          134.8353140,
+          35.2974825
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T12:57:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=8739752398642446776",
+        "location": {
+          "address": "日本、〒669-5252 兵庫県朝来市和田山町竹田 字上町西側363番",
+          "country_code": "JP",
+          "name": "竹田城 城下町 ホテルEN"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          100.5042721,
+          13.7429396
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T11:14:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=11489123120924883949",
+        "location": {
+          "address": "ถนน จักรวรรดิ Chakkrawat, เขต จักรวรรดิ์, Bangkok 10100 タイ",
+          "country_code": "TH",
+          "name": "サンペーン市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          100.5079814,
+          13.7376276
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T11:07:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=10248235641123408105",
+        "location": {
+          "address": "Thái Lan, 1326 Song Wat Rd, Chakkrawat, Samphanthawong, Bangkok 10100 タイ",
+          "country_code": "TH",
+          "name": "Road Of Cinnamon"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          100.5131781,
+          13.7375994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T11:04:16Z",
+        "google_maps_url": "http://maps.google.com/?cid=9754574863809917124",
+        "location": {
+          "address": "ถ. เจริญกรุง Talat Noi, Samphanthawong, Bangkok 10100 タイ",
+          "country_code": "TH",
+          "name": "Chan Khanom Wan"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          100.5504245,
+          13.7997810
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T10:39:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=10516346959717498187",
+        "location": {
+          "address": "587, 10 Kamphaeng Phet 2 Rd, Khwaeng Chatuchak, Chatuchak, Bangkok 10900 タイ",
+          "country_code": "TH",
+          "name": "チャトゥチャック市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.9933217,
+          18.7914856
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T10:35:23Z",
+        "google_maps_url": "http://maps.google.com/?cid=3650805988636001178",
+        "location": {
+          "address": "171 Mun Mueang Rd Old City Tambon Si Phum, Mueang Chiang Mai District, Chiang Mai 50200 タイ",
+          "country_code": "TH",
+          "name": "SomPetch Kitchen - Local Thai food Chiang Mai"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.9935273,
+          18.7863377
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T10:08:56Z",
+        "google_maps_url": "http://maps.google.com/?cid=8860246147077972855",
+        "location": {
+          "address": "ตําบล, 45 Kotchasarn Rd, Tambon Chang Moi, Mueang Chiang Mai District, Chiang Mai 50100 タイ",
+          "country_code": "TH",
+          "name": "アルンライ"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.9955681,
+          18.7770657
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T05:53:41Z",
+        "google_maps_url": "http://maps.google.com/?cid=2992999415371819311",
+        "location": {
+          "address": "118 Ragang Rd, Haiya Sub-district, Mueang Chiang Mai District, Chiang Mai 50100 タイ",
+          "country_code": "TH",
+          "name": "メーカー運河"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.9916197,
+          18.7928242
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T05:44:12Z",
+        "google_maps_url": "http://maps.google.com/?cid=302333281680191926",
+        "location": {
+          "address": "19 3 Mun Mueang Rd Old City Si Phum, เมือง Chiang Mai 50200 タイ",
+          "country_code": "TH",
+          "name": "クンケー ジュースバー"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.9889250,
+          18.7867078
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-27T05:27:35Z",
+        "google_maps_url": "http://maps.google.com/?cid=2939329981647636852",
+        "location": {
+          "address": "6/4 Phrapokklao rd Prasingha Muangchiangmai Prasingha Muang Chiang Mai 50200 タイ",
+          "country_code": "TH",
+          "name": "Lazy Lemon, Old City"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          99.0002986,
+          18.7852244
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T13:52:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=805850765827944477",
+        "location": {
+          "address": "Changklan Rd, Chang Moi Sub-district, Mueang Chiang Mai District, Chiang Mai 50100 タイ",
+          "country_code": "TH",
+          "name": "チェンマイ ナイトバザール"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          99.0013087,
+          18.7902745
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T13:38:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=8774498114757061699",
+        "location": {
+          "address": "88/1 Wichayanon Rd, Chang Moi Sub-district, Mueang Chiang Mai District, Chiang Mai 50300 タイ",
+          "country_code": "TH",
+          "name": "トンラムヤイ市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          99.0005519,
+          18.7893796
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T13:28:50Z",
+        "google_maps_url": "http://maps.google.com/?cid=11143562077816577287",
+        "location": {
+          "address": "ุ 68 Kuang Men Rd, Mueang Chiang Mai District, Chiang Mai 50300 タイ",
+          "name": "チェンマイプラスティック"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          98.9995904,
+          18.7891523
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T13:21:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=1998603270886005993",
+        "location": {
+          "address": "QXQX+MR8, Tambon Chang Moi, Mueang Chiang Mai District, Chiang Mai 50300 タイ",
+          "country_code": "TH",
+          "name": "モン族市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5206489,
+          25.0522260
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T13:08:17Z",
+        "google_maps_url": "http://maps.google.com/?cid=10232605859086010136",
+        "location": {
+          "address": "10491 台湾 Taipei City, Zhongshan District, Min'an Village, Nanjing W Rd, 14號4樓",
+          "country_code": "TW",
+          "name": "神農生活"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5211324,
+          25.0606145
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T10:13:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=9813697301122449300",
+        "location": {
+          "address": "No. 1號, Tianxiang Rd, Jiying Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "阿国切仔麺"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5093488,
+          25.0534658
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T01:29:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=6706474188860179498",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Yongle Village, Nanjing W Rd, 279號2樓",
+          "country_code": "TW",
+          "name": "A Design & Life Project"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5298860,
+          25.0313226
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T01:24:26Z",
+        "google_maps_url": "http://maps.google.com/?cid=16663649875436227512",
+        "location": {
+          "address": "No. 10號, Lane 31, Yongkang St, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "甜満"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5137310,
+          25.0604710
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T01:24:09Z",
+        "google_maps_url": "http://maps.google.com/?cid=8703406974196891221",
+        "location": {
+          "address": "No. 195-3, Section 2, Chongqing N Rd, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "林茂森茶行"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5232740,
+          25.0525095
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-26T01:23:35Z",
+        "google_maps_url": "http://maps.google.com/?cid=2317726318200307724",
+        "location": {
+          "address": "No. 9號, Section 1, Nanjing E Rd, Kangle Village, Zhongshan District, Taipei City, 台湾 10450",
+          "country_code": "TW",
+          "name": "オークラ プレステージ台北"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5199509,
+          25.0529232
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T22:38:38Z",
+        "google_maps_url": "http://maps.google.com/?cid=16736892914001513149",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Guangneng Village, Nanjing W Rd, 35號中山捷運站4號出口",
+          "country_code": "TW",
+          "name": "Ijysheng Nanxi"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5148779,
+          25.0454396
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T22:38:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=5211445375255859230",
+        "location": {
+          "address": "No. 18, Guanqian Rd, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "ワトソンズ"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5199494,
+          25.0574264
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T22:36:58Z",
+        "google_maps_url": "http://maps.google.com/?cid=12991271836181524151",
+        "location": {
+          "address": "No. 96號, Minsheng W Rd, Guangneng Village, Datong District, Taipei City, 台湾 103",
+          "name": "信成蔴油廠"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5058862,
+          25.0430156
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T22:35:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=13288961206651553707",
+        "location": {
+          "address": "No. 76-3號, Xining Rd, Ximen Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "Jia Vin Bakery - Ximen Store"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5119507,
+          25.0399991
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T14:07:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=182234988661852153",
+        "location": {
+          "address": "No. 122號, Section 1, Chongqing S Rd, Jianguo Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "総統府"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5095788,
+          25.0555450
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T14:06:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=2556087521693611136",
+        "location": {
+          "address": "No. 14號, Lane 72, Section 1, Dihua St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "餅乾打人Cookies Hitpeople"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.8823921,
+          36.5626486
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T14:00:46Z",
+        "google_maps_url": "http://maps.google.com/?cid=4275394196797888109",
+        "location": {
+          "address": "日本、〒320-0033 栃木県宇都宮市本町１−２４",
+          "country_code": "JP",
+          "name": "香蘭"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2301811,
+          22.9874266
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T13:58:57Z",
+        "google_maps_url": "http://maps.google.com/?cid=16605764814022224215",
+        "location": {
+          "address": "No. 375號, Yunong Rd, East District, Tainan City, 台湾 701",
+          "country_code": "TW",
+          "name": "万客楼"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5295697,
+          25.0326978
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T11:58:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=14528400416999877238",
+        "location": {
+          "address": "No. 3號, Lane 6, Yongkang St, 大安區 Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Bao maison宝物 \\ A gift store in Taipei /独立風格礼物店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5295979,
+          25.0325784
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T11:58:07Z",
+        "google_maps_url": "http://maps.google.com/?cid=3214351878254974855",
+        "location": {
+          "address": "No. 4號, Lane 6, Yongkang St, Yongkang Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "厚里"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5296500,
+          25.0328601
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-25T11:55:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=7238133529419937",
+        "location": {
+          "address": "No. 6號, Lane 4, Yongkang St, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "金品茶語 King Ping Cha Yu"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5260506,
+          25.0648392
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-24T13:21:50Z",
+        "google_maps_url": "http://maps.google.com/?cid=3267507498880027510",
+        "location": {
+          "address": "No. 26, Nong'an St, Heng'an Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "洪記豆漿大王 (農安街店)"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5170032,
+          25.0450099
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T10:34:33Z",
+        "google_maps_url": "http://maps.google.com/?cid=4345773194886719868",
+        "location": {
+          "address": "No. 24, Gongyuan Rd, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "黄金屋早餐"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5243350,
+          25.0644857
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T10:30:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=8282719880989632211",
+        "location": {
+          "address": "Shuangcheng St, Heng'an Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "雙城街夜市"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5104063,
+          25.0446358
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T10:09:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=2108654066281725334",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Guangfu Village, Yanping S Rd, 61號2樓",
+          "country_code": "TW",
+          "name": "台北東一排骨総店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5277310,
+          25.0299164
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T10:06:36Z",
+        "google_maps_url": "http://maps.google.com/?cid=9174465890725769901",
+        "location": {
+          "address": "Jinhua St, Jin'an Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "人算不如緑豆蒜"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5167281,
+          25.0135193
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T09:54:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=4908645834128868862",
+        "location": {
+          "address": "No. 42號, Lixing St, Lixing Village, Yonghe District, New Taipei City, 台湾 234",
+          "country_code": "TW",
+          "name": "渓洲公有零售市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5314050,
+          25.0412457
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T09:49:57Z",
+        "google_maps_url": "http://maps.google.com/?cid=15374126407556185569",
+        "location": {
+          "address": "No. 9-4號, Lane 27, Linyi St, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "雹仔豆花 塩滷豆花"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5059704,
+          25.0064550
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T09:47:46Z",
+        "google_maps_url": "http://maps.google.com/?cid=12386850521912770666",
+        "location": {
+          "address": "No. 332號, Section 1, Zhongshan Rd, Bao'an Village, Yonghe District, New Taipei City, 台湾 234",
+          "country_code": "TW",
+          "name": "莫名福州乾拌面"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5074567,
+          25.1392465
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T09:00:07Z",
+        "google_maps_url": "http://maps.google.com/?cid=15069034144160622563",
+        "location": {
+          "address": "No. 9號, Lane 22, Xinmin Rd, Linquan Village, Beitou District, Taipei City, 台湾 112",
+          "name": "中心新村 Heart Village"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5150647,
+          25.0546937
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T04:56:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=10069416250080083292",
+        "location": {
+          "address": "No. 11號, Ningxia Rd, Xingming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "小北百貨台北寧夏店 SHOWBA"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5143021,
+          25.0500857
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T04:54:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=11464376284415950363",
+        "location": {
+          "address": "No. 6號, Lane 29, Zhengzhou Rd, Jianming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "感覚館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5144301,
+          25.0502991
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T04:54:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=10778302427558178513",
+        "location": {
+          "address": "No. 16號, Lane 29, Zhengzhou Rd, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "晶銀飾品批発"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T04:36:26Z",
+        "google_maps_url": "http://maps.google.com/?q=110+%E5%8F%B0%E6%B9%BE+%E5%8F%B0%E5%8C%97%E5%B8%82+%E4%BF%A1%E7%BE%A9%E5%8C%BA+%E8%B1%A1%E5%B1%B1&ftid=0x3442abac5b58b165:0x6db89036490f6520",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5549877,
+          25.0520718
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-23T04:31:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=3683736660061655504",
+        "location": {
+          "address": "No. 1, Alley 4, Lane 133, Section 4, Nanjing E Rd, Dongshi Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "冠京華"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.3469003,
+          24.9511410
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-22T13:01:35Z",
+        "google_maps_url": "http://maps.google.com/?cid=13088850155911175048",
+        "location": {
+          "address": "239 台湾 New Taipei City, Yingge District, Tongqing Village, Yuying St, 67號3F",
+          "country_code": "TW",
+          "name": "鴬歌老街"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.3698182,
+          24.9337605
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-22T12:53:31Z",
+        "google_maps_url": "http://maps.google.com/?cid=2404430077241660724",
+        "location": {
+          "address": "No. 37-147號, Minquan St, Sanxia Village, Sanxia District, New Taipei City, 台湾 237",
+          "country_code": "TW",
+          "name": "三峽老街"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5237230,
+          25.0340691
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-22T06:00:44Z",
+        "google_maps_url": "http://maps.google.com/?cid=4871427777013035380",
+        "location": {
+          "address": "No. 19, Section 2, Hangzhou S Rd, Guangming Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Hang Zhou Xiao Long Bao (Da'an)"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4984418,
+          25.0383799
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-22T05:54:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=4042976644175553040",
+        "location": {
+          "address": "108 台湾 Taipei City, Wanhua District, Huaxi St, 113攤",
+          "country_code": "TW",
+          "name": "Zhen Guo the Yummy Fruit"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5204958,
+          25.0581172
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T12:42:17Z",
+        "google_maps_url": "http://maps.google.com/?cid=4837909606986913059",
+        "location": {
+          "address": "No. 16號, Wanquan St, Shuanglian Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "世紀豆漿"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5061578,
+          25.0417500
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:52:41Z",
+        "google_maps_url": "http://maps.google.com/?cid=13128201838125058872",
+        "location": {
+          "address": "No. 29-2號, Neijiang St, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "劉湯包"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:49:51Z",
+        "google_maps_url": "http://maps.google.com/?q=Siping+St,+Zhongshan+District,+Taipei+City,+%E5%8F%B0%E6%B9%BE+10491&ftid=0x3442a960929e403b:0x57e89a29d6da2a4d",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5066831,
+          25.0424871
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:38:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=2923467209427404550",
+        "location": {
+          "address": "No. 28號, Chengdu Rd, Ximen Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "師園塩酥鶏 （西門店）"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5063540,
+          25.0425660
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:28:57Z",
+        "google_maps_url": "http://maps.google.com/?cid=14027807030527009220",
+        "location": {
+          "address": "No. 42號, Chengdu Rd, Ximen Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "Fong Da Coffee"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5140864,
+          25.0591212
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:13:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=12626379221310896974",
+        "location": {
+          "address": "No. 171號, Section 2, Chongqing N Rd, Shuanglian Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "万家福 重慶店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5094979,
+          25.0587405
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:09:03Z",
+        "google_maps_url": "http://maps.google.com/?cid=11644962979573605649",
+        "location": {
+          "address": "No. 190號, Section 1, Dihua St, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "大春煉皂 大稲埕旗艦店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5097914,
+          25.0565138
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T10:08:24Z",
+        "google_maps_url": "http://maps.google.com/?cid=17383151144997321042",
+        "location": {
+          "address": "No. 108號, Section 1, Dihua St, Yongle Village, Datong District, Taipei City, 台湾 10344",
+          "country_code": "TW",
+          "name": "梁山泊一零捌｜台湾文創小百貨"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5089290,
+          25.0581820
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T03:00:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=2567404852866196208",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Dayou Village, Guisui St, 301號1樓",
+          "country_code": "TW",
+          "name": "王瑞珍茶業有限公司"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5351672,
+          25.0645380
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T02:47:49Z",
+        "google_maps_url": "http://maps.google.com/?cid=12767105961722389965",
+        "location": {
+          "address": "No. 182號, Nong'an St, Xingzheng Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "八方雲集-農安店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5133139,
+          25.0593921
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-21T02:32:26Z",
+        "google_maps_url": "http://maps.google.com/?cid=14853800549530816819",
+        "location": {
+          "address": "No. 172號, Section 2, Chongqing N Rd, Yanping Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Hù House, Taipei"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5689674,
+          25.0238480
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:40:55Z",
+        "google_maps_url": "http://maps.google.com/?cid=17983360859931356926",
+        "location": {
+          "address": "No. 461號, Wuxing St, Hui'an Village, Xinyi District, Taipei City, 台湾 110",
+          "country_code": "TW",
+          "name": "無事生活 活版印刷小茶館 Letterpress Tea House"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5294505,
+          25.0254135
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:39:38Z",
+        "google_maps_url": "http://maps.google.com/?cid=8828296643992928720",
+        "location": {
+          "address": "No. 39號, Lane 16, Taishun St, 大安區 Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Xiaoman Tea Experience"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5309878,
+          25.0299534
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:34:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=15765436966329966049",
+        "location": {
+          "address": "No. 249-1號, Jinhua St, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "萃釅 AINSI THÉ"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5197679,
+          25.0566771
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:29:05Z",
+        "google_maps_url": "http://maps.google.com/?cid=9205708982467243438",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Guangneng Village, Lane 71, Chifeng St, 3號一樓",
+          "country_code": "TW",
+          "name": "郁郁YùYù | 赤峰気味日常体験室"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5118410,
+          25.0544211
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:28:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=5214321206314612654",
+        "location": {
+          "address": "No. 13號, Section 2, Yanping N Rd, Zhaoyang Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Cafe Sole"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5085088,
+          25.0551882
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:27:48Z",
+        "google_maps_url": "http://maps.google.com/?cid=14469251280447560714",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Yongle Village, Lane 86, Xining N Rd, 12號1樓",
+          "country_code": "TW",
+          "name": "蝉 Bar Chán"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5105724,
+          25.0546301
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:27:06Z",
+        "google_maps_url": "http://maps.google.com/?cid=9747817726039928297",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Yongle Village, Section 1, Dihua St, 21號, 1F靠6號出口處, Yong Le Market, 1024室",
+          "country_code": "TW",
+          "name": "LOKOSOKO POP SHOP"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5154148,
+          25.0567882
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-20T05:09:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=2469574169688698287",
+        "location": {
+          "address": "No. 24號, Ningxia Rd, Xingming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "大橋頭 祥記純糖麻糬 寧夏店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5173268,
+          25.0573901
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-19T23:45:12Z",
+        "google_maps_url": "http://maps.google.com/?cid=11544204264076827081",
+        "location": {
+          "address": "No. 169-1號, Minsheng W Rd, Shuanglian Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "双連現烤蛋糕"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5155865,
+          25.0573820
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-19T23:44:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=6971991644493487220",
+        "location": {
+          "address": "No. 49號, Ningxia Rd, Shuanglian Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "豆花荘"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5127671,
+          25.0471281
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-19T11:33:40Z",
+        "google_maps_url": "http://maps.google.com/?cid=10094558515442250713",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Guangfu Village, 忠孝西路一段100號",
+          "country_code": "TW",
+          "name": "雲客来刀削面館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.7002261,
+          35.7011734
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-17T12:11:49Z",
+        "google_maps_url": "http://maps.google.com/?cid=3136936690466486708",
+        "location": {
+          "address": "日本、〒169-0073 東京都新宿区百人町１丁目１０−１５ JR新大久保駅ビル ４F",
+          "name": "K,D,C,,,キムチドリアンカルダモン"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.7043348,
+          35.6961319
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-17T12:08:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=5434304637530590741",
+        "location": {
+          "address": "日本、〒160-0021 東京都新宿区歌舞伎町２丁目２２−１３",
+          "country_code": "JP",
+          "name": "台湾料理 皇品"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5229749,
+          25.0496398
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-13T21:18:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=15866143671964709551",
+        "location": {
+          "address": "No. 19號, Section 1, Chang'an E Rd, Zhengde Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "Zhen Fang Breakfast Sandwiches"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5022056,
+          25.0364417
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T12:16:53Z",
+        "google_maps_url": "http://maps.google.com/?cid=15704078809479113519",
+        "location": {
+          "address": "No. 104號, Guangzhou St, Fuyin Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "周記肉粥店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5267355,
+          25.0346276
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T12:09:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=12487866105842756002",
+        "location": {
+          "address": "No. 81號, Section 2, Xinyi Rd, Wenxiang Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "東門市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.7020712,
+          35.6904509
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T00:28:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=16281149496681492171",
+        "location": {
+          "address": "日本、〒160-0022 東京都新宿区新宿３丁目３６−１４ KAWANO ANNEX 6・7F",
+          "country_code": "JP",
+          "name": "ベトナム料理 バインセオサイゴン新宿 Vietnamese Restaurant Banh Xeo Saigon Shinjuku"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.1969595,
+          22.9910754
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T00:18:45Z",
+        "google_maps_url": "http://maps.google.com/?cid=9590103266872809101",
+        "location": {
+          "address": "No. 142號, Section 2, Guohua St, Fuqian Village, West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "葉家小巻米粉"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.7059682,
+          35.7224867
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-05T01:56:45Z",
+        "google_maps_url": "http://maps.google.com/?cid=15397130196869681257",
+        "location": {
+          "address": "日本、〒171-0031 東京都豊島区目白３丁目１３−２３ 目白グラニテ ２Ｆ",
+          "country_code": "JP",
+          "name": "中国茶房 一期一会"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.1614754,
+          22.9994764
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-04T22:41:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=14531624740468646438",
+        "location": {
+          "address": "No. 5號, Gubao St, Tianfei Village, Anping District, Tainan City, 台湾 708",
+          "country_code": "TW",
+          "name": "A-Cai Beef Soup"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5287807,
+          25.0328506
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T10:42:40Z",
+        "google_maps_url": "http://maps.google.com/?cid=12991347601406657115",
+        "location": {
+          "address": "No. 37號, Lane 31, Section 2, Jinshan S Rd, Yongkang Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Dongmen Dumplings"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5267516,
+          25.0298348
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T10:30:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=9621805563638312540",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Jin'an Village, Section 2, Jinshan S Rd, 129號東門大廈",
+          "country_code": "TW",
+          "name": "員林商店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5233129,
+          25.0294806
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T10:28:25Z",
+        "google_maps_url": "http://maps.google.com/?cid=14561764494105981795",
+        "location": {
+          "address": "No. 35, Chaozhou St, Jintai Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "新鮮豆漿"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5153585,
+          25.0643439
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T10:27:15Z",
+        "google_maps_url": "http://maps.google.com/?cid=17963209059069946973",
+        "location": {
+          "address": "No. 91號, Lanzhou St, Penglai Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "無名豆漿店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5166771,
+          25.0666196
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T10:25:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=10348537047165843176",
+        "location": {
+          "address": "No. 2號, Lane 87, Dalong St, Siwen Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Mei Zhen Doujiang Breakfast Restaurant"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.6999320,
+          35.7126873
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T07:03:56Z",
+        "google_maps_url": "http://maps.google.com/?cid=3284946242741086258",
+        "location": {
+          "address": "日本、〒169-0075 東京都新宿区高田馬場３丁目１３−１３ １ノークビル 1階",
+          "country_code": "JP",
+          "name": "良縁糖水"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.6861776,
+          35.7159464
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-30T06:29:16Z",
+        "google_maps_url": "http://maps.google.com/?cid=6923604835874998710",
+        "location": {
+          "address": "日本、〒161-0035 東京都新宿区中井１丁目１−１２",
+          "country_code": "JP",
+          "name": "コーヒーノトモダチ いわむら珈琲店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5049810,
+          25.0292202
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-29T10:27:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=13036533489898957567",
+        "location": {
+          "address": "No. 2, Lane 303, Section 2, Zhonghua Rd, Zhongqin Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "糖品角屋"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5047711,
+          25.0294573
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-29T09:59:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=16434462625972447765",
+        "location": {
+          "address": "No. 2號, Lane 301, Section 2, Zhonghua Rd, Zhongqin Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "黄豆家"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4451427,
+          25.1696621
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T09:59:50Z",
+        "google_maps_url": "http://maps.google.com/?cid=11194838978754149223",
+        "location": {
+          "address": "No. 9號, Lane 21, Yingzhuan Rd, Changgeng Village, Tamsui District, New Taipei City, 台湾 251",
+          "country_code": "TW",
+          "name": "淡水滬尾豆花店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4417874,
+          25.1702937
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T09:33:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=11477244000890189205",
+        "location": {
+          "address": "No. 24, Lane 129, Zhongshan Rd, Qingwen Village, Tamsui District, New Taipei City, 台湾 251",
+          "country_code": "TW",
+          "name": "五福食堂"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T06:39:05Z",
+        "google_maps_url": "http://maps.google.com/?q=%E3%80%92113-0032+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%BC%A5%E7%94%9F%EF%BC%92%E4%B8%81%E7%9B%AE%EF%BC%94%E2%88%92%EF%BC%98+%E7%A7%80%E5%92%8C%E5%BC%A5%E7%94%9F%E7%94%BA%E3%83%AC%E3%82%B8%E3%83%87%E3%83%B3%E3%82%B9&ftid=0x60188c2e268b529b:0xad81d28be4c3226e",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5208384,
+          25.0565128
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T01:07:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=10436293862723499121",
+        "location": {
+          "address": "No. 1號, Alley 25, Lane 66, Minsheng W Rd, 中山區 Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "COOKIE886"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5236296,
+          25.0548016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T00:56:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=3527133034624622074",
+        "location": {
+          "address": "No. 16號, Changchun Rd, Kangle Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "King Ping Tea Restaurant"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5571641,
+          25.0578988
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T00:54:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=13164802168439189630",
+        "location": {
+          "address": "105 台湾 Taipei City, Songshan District, Jieshou Village, Alley 4, Lane 36, Section 5, Minsheng E Rd, 1號1樓",
+          "country_code": "TW",
+          "name": "Sunny Hills Taipei Minsheng Park Store"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4888057,
+          25.0592170
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T00:49:28Z",
+        "google_maps_url": "http://maps.google.com/?cid=3867241816870540502",
+        "location": {
+          "address": "No. 1號, Sanning St, Guotian Village, Sanchong District, New Taipei City, 台湾 241",
+          "country_code": "TW",
+          "name": "小上海小吃"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5506462,
+          25.0541638
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-22T00:40:49Z",
+        "google_maps_url": "http://maps.google.com/?cid=9113741545818920492",
+        "location": {
+          "address": "No. 13號, Lane 155, Dunhua N Rd, Zhonghua Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "京鼎小館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5119140,
+          25.0568477
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-21T14:23:34Z",
+        "google_maps_url": "http://maps.google.com/?cid=17525777334126857174",
+        "location": {
+          "address": "No. 316號, Minsheng W Rd, Zhaoyang Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "義功堂"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5244505,
+          25.0644137
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:41:45Z",
+        "google_maps_url": "http://maps.google.com/?cid=3028124306084701669",
+        "location": {
+          "address": "No. 15-5號, Shuangcheng St, Heng'an Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "Kebuke Tea Company"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5241840,
+          25.0665060
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:36:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=17766646873045030280",
+        "location": {
+          "address": "No. 34之1號, Shuangcheng St, Qingguang Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "Shin Yeh Main Restaurant"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5517429,
+          25.0339460
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:32:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=2597257902479135811",
+        "location": {
+          "address": "No. 7號, Lane 199, Section 4, Xinyi Rd, Dun'an Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Q sweet 巧克力菁点蝉聯四届世界冠軍.全球得奨最多亜洲巧克力師.毎周営業時間不定.金牌巧克力.法式水果軟糖.黒巧克力.素食甜点台北伴手礼.女主厨.素"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5247056,
+          25.0617505
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:31:12Z",
+        "google_maps_url": "http://maps.google.com/?cid=5680837089833225717",
+        "location": {
+          "address": "No. 33號, Lane 137, Section 2, Zhongshan N Rd, Juye Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "円山老崔蒸包"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5291624,
+          25.0479941
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:23:15Z",
+        "google_maps_url": "http://maps.google.com/?cid=5967097281799035363",
+        "location": {
+          "address": "No. 58號, Section 1, Chang'an E Rd, Zhengshou Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "阿財蔬菜羊肉炉"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5549354,
+          25.0299704
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:16:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=4515020340179131135",
+        "location": {
+          "address": "No. 104號, Linjiang St, Linjiang Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Shijia Guabao"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5255367,
+          25.0890906
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T12:12:07Z",
+        "google_maps_url": "http://maps.google.com/?cid=12718693462168875201",
+        "location": {
+          "address": "No. 31號, Danan Rd, Renyong Village, Shilin District, Taipei City, 台湾 111",
+          "country_code": "TW",
+          "name": "好朋友涼麵"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5188985,
+          25.0462353
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T11:55:55Z",
+        "google_maps_url": "http://maps.google.com/?cid=8703005641083153953",
+        "location": {
+          "address": "No. 1號, Lane 29, Section 1, Zhongxiao W Rd, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "正豪季水餃（忠孝西路店）"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5137602,
+          25.0457149
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T11:49:53Z",
+        "google_maps_url": "http://maps.google.com/?cid=1174056091795400445",
+        "location": {
+          "address": "No. 2號, Lane 14, Section 1, Kaifeng St, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "劉山東牛肉麺"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5208285,
+          25.0569138
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T11:46:30Z",
+        "google_maps_url": "http://maps.google.com/?cid=15178036466311847648",
+        "location": {
+          "address": "104 台湾 Taipei City, Zhongshan District, Min'an Village, Lane 66, Minsheng W Rd, 21號一樓",
+          "country_code": "TW",
+          "name": "榕美樹館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.5848557,
+          35.7225119
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T11:16:10Z",
+        "google_maps_url": "http://maps.google.com/?cid=5125011533694328189",
+        "location": {
+          "address": "日本、〒177-0053 東京都練馬区関町南３丁目４−５１ 梁山泊",
+          "country_code": "JP",
+          "name": "中華 梁山泊"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5062950,
+          25.0434989
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-15T10:48:41Z",
+        "google_maps_url": "http://maps.google.com/?cid=17310135948739941299",
+        "location": {
+          "address": "1樓, No. 157號, Xining Rd, Ximen Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "問鼎 ‧ 皇上吉祥 麻辣養生鍋西門店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5141834,
+          25.0559075
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-13T10:42:28Z",
+        "google_maps_url": "http://maps.google.com/?cid=8173077605302286306",
+        "location": {
+          "address": "No. 71-1號, Section 2, Chongqing N Rd, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "福田一方鳳梨酥"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5244367,
+          25.0525523
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-12T17:23:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=15212305546664378036",
+        "location": {
+          "address": "No. 2號, Lane 31, Section 1, Nanjing E Rd, Kangle Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "雲彩軒"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5164263,
+          25.0461917
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-11T14:33:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=7358327447210385084",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Liming Village, 忠孝西路一段38號1F",
+          "country_code": "TW",
+          "name": "来好 LAI HAO 凱撒分店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5152918,
+          25.0563490
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-11T08:29:37Z",
+        "google_maps_url": "http://maps.google.com/?cid=8480770231485709370",
+        "location": {
+          "address": "No. 060攤位, Ningxia Rd, Xingming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "方家雞肉飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.8436103,
+          25.1078122
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-10T06:36:00Z",
+        "google_maps_url": "http://maps.google.com/?cid=15615402276215728655",
+        "location": {
+          "address": "2樓 No, No. 7-2號, Shuqi Rd, Ruifang District, New Taipei City, 台湾 224",
+          "country_code": "TW",
+          "name": "九彬阿理厨坊"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5297056,
+          25.0326689
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-10T04:25:36Z",
+        "google_maps_url": "http://maps.google.com/?cid=16837403176460704493",
+        "location": {
+          "address": "No. 1號, Lane 6, Yongkang St, Yongkang Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Tian Jin Onion Pancake"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5331189,
+          25.0626264
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-09T07:30:10Z",
+        "google_maps_url": "http://maps.google.com/?cid=17719866150982682683",
+        "location": {
+          "address": "104 台湾 Taipei City, Zhongshan District, Xingzheng Village, Section 2 Minquan E Rd, 107號命理街西側10號 Xingtian Temple, B1",
+          "name": "李欣芳命理占卜館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5318546,
+          25.0618994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:29:33Z",
+        "google_maps_url": "http://maps.google.com/?cid=16935911629389420207",
+        "location": {
+          "address": "10491 台湾 Taipei City, Zhongshan District, Xinsheng Village, Lane 362, Songjiang Rd, 36號1F",
+          "name": "卜芸精進開運館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5459374,
+          25.0430223
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:24:00Z",
+        "google_maps_url": "http://maps.google.com/?cid=13196333148644777007",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Guangwu Village, Lane 52, Section 1, Da'an Rd, 6號1樓",
+          "country_code": "TW",
+          "name": "竹之坊養身会館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5455170,
+          25.0418110
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:22:58Z",
+        "google_maps_url": "http://maps.google.com/?cid=2742721560597488370",
+        "location": {
+          "address": "10667 台湾 Taipei City, Da’an District, Guangwu Village, Section 4, Zhongxiao E Rd, 55-1號（55號2樓",
+          "country_code": "TW",
+          "name": "金美足体養生会館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5096980,
+          25.0584550
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:07:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=623047285223002583",
+        "location": {
+          "address": "No. 159號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 10347",
+          "country_code": "TW",
+          "name": "杜甲 A-Ma 台北廸化店 香料体験概念店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5099649,
+          25.0546286
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:05:03Z",
+        "google_maps_url": "http://maps.google.com/?cid=3448496192453810377",
+        "location": {
+          "address": "No. 34號, Section 1, Dihua St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "小芸埕 Artyard"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5606383,
+          25.0438366
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:02:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=14423639308365593052",
+        "location": {
+          "address": "No. 133號, Guangfu S Rd, Xinren Village, Xinyi District, Taipei City, 台湾 11072",
+          "name": "松山文創園区"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5338733,
+          25.0628658
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T17:00:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=12737005530557890708",
+        "location": {
+          "address": "No. 109, Section 2 Minquan E Rd, Xingzheng Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "行天宮"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5673139,
+          25.0381554
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T16:46:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=7330480632889664212",
+        "location": {
+          "address": "110 台湾 Taipei City, Xinyi District, 信義區 Songgao Rd, 16號1-2 樓",
+          "country_code": "TW",
+          "name": "無印良品"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5146457,
+          25.0509665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T10:03:35Z",
+        "google_maps_url": "http://maps.google.com/?cid=2433287069217116553",
+        "location": {
+          "address": "No. 17號, Lane 220, Chang'an W Rd, Jianming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Dadaocheng Braised Pork Rice"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5145961,
+          25.0506986
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T09:57:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=9139217041808854201",
+        "location": {
+          "address": "No. 29號, Lane 220, Chang'an W Rd, Jianming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "後駅鵝肉店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.8429576,
+          25.1086616
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T08:35:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=7915729221960617086",
+        "location": {
+          "address": "No. 308號, Qingbian Rd, Chongwen Village, Ruifang District, New Taipei City, 台湾 224",
+          "country_code": "TW",
+          "name": "Artist Teahouse"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5295991,
+          25.0321637
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T08:28:50Z",
+        "google_maps_url": "http://maps.google.com/?cid=1700997140142501946",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Lane 8, Yongkang St, 2號阿原YUAN 旁",
+          "country_code": "TW",
+          "name": "淡果香 From Nature｜果乾水第一品牌"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5302263,
+          25.0518549
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T08:21:09Z",
+        "google_maps_url": "http://maps.google.com/?cid=15829275673609558047",
+        "location": {
+          "address": "No. 62號, Section 2, Nanjing E Rd, Xingya Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "千里行足体養生会館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5062259,
+          25.0376995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T08:07:28Z",
+        "google_maps_url": "http://maps.google.com/?cid=11742532391222076713",
+        "location": {
+          "address": "No. 1號, Guilin Rd, Rende Village, Wanhua District, Taipei City, 台湾 108",
+          "country_code": "TW",
+          "name": "Uni-PROSPERiTY"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5219127,
+          25.0427329
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T08:04:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=10311160803257446935",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Xingfu Village, Section 1, Jinan Rd, 7號1樓",
+          "country_code": "TW",
+          "name": "双月食品社 済南店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2286850,
+          22.9921000
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T07:49:43Z",
+        "google_maps_url": "http://maps.google.com/?cid=12856661432859774537",
+        "location": {
+          "address": "No. 91號, Dongxing Rd, Dongming Village, East District, Tainan City, 台湾 701",
+          "country_code": "TW",
+          "name": "寓点"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5479900,
+          25.0413070
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T07:34:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=14760769661192377338",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Ren'ai Village, Section 4, Zhongxiao E Rd, 128號2樓",
+          "country_code": "TW",
+          "name": "享鴨 烤鴨与中華料理 台北忠孝東店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.2041250,
+          22.9890496
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T06:32:34Z",
+        "google_maps_url": "http://maps.google.com/?cid=11220780884503943427",
+        "location": {
+          "address": "No. 199號, Section 1, Fuqian Rd, 中西區 West Central District, Tainan City, 台湾 700",
+          "country_code": "TW",
+          "name": "莉莉水果店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5319688,
+          25.0437619
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T04:31:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=10012287588089770691",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Meihua Village, Lane 82, Section 1, Bade Rd, 8號1樓",
+          "country_code": "TW",
+          "name": "玖伍川味牛肉麵"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5110700,
+          25.0547042
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T04:29:23Z",
+        "google_maps_url": "http://maps.google.com/?cid=8255437376600001340",
+        "location": {
+          "address": "No. 43號, Minle St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "純真豆花"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.6876102,
+          23.9519770
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-08T04:28:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=2660825269448640291",
+        "location": {
+          "address": "No. 35號, Xiangshang Rd, Yingbei Village, Nantou City, Nantou County, 台湾 540",
+          "country_code": "TW",
+          "name": "家香味食堂"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5616068,
+          25.0296689
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:38:10Z",
+        "google_maps_url": "http://maps.google.com/?cid=7520080878774340822",
+        "location": {
+          "address": "No. 129, Wuxing St, Jingxin Village, Xinyi District, Taipei City, 台湾 110",
+          "country_code": "TW",
+          "name": "家香豆漿店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5115433,
+          25.0557465
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:32:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=2693357381691636757",
+        "location": {
+          "address": "No. 72, Section 2, Yanping N Rd, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "加福奇士蛋糕專門店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5126464,
+          25.0517775
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:31:23Z",
+        "google_maps_url": "http://maps.google.com/?cid=3699361104731673782",
+        "location": {
+          "address": "No. 292, Chang'an W Rd, Jiangong Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "李記豆漿"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5185362,
+          25.0320911
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:29:48Z",
+        "google_maps_url": "http://maps.google.com/?cid=15694935650441423724",
+        "location": {
+          "address": "No. 10-1號, Section 1, Roosevelt Rd, Longfu Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "Jin Feng Braised Pork Rice"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5509572,
+          25.0580268
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:25:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=4230277990670008435",
+        "location": {
+          "address": "No. 65號, Section 4, Minsheng E Rd, Jingzhong Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "degugu果果廸"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5232988,
+          25.0507812
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:21:47Z",
+        "google_maps_url": "http://maps.google.com/?cid=9203233392775861124",
+        "location": {
+          "address": "No. 13之1號, Lane 105, Section 1, Zhongshan N Rd, Zhengde Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "新純香款茶舗"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5405856,
+          25.0413249
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:20:18Z",
+        "google_maps_url": "http://maps.google.com/?cid=1834323149954817359",
+        "location": {
+          "address": "No. 12號, Alley 3, Lane 216, Section 3, Zhongxiao E Rd, Yicun Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "台湾人ㄟ脆皮鮮奶甜甜圏 忠孝店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5176011,
+          25.0450452
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:15:17Z",
+        "google_maps_url": "http://maps.google.com/?cid=11020845308313699874",
+        "location": {
+          "address": "No. 13, Qingdao W Rd, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "青島飯糰"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5049075,
+          25.0425924
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:03:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=15167923438729704615",
+        "location": {
+          "address": "108 台湾 Taipei City, Wanhua District, Ximen Village, Kunming St, 89號1樓",
+          "country_code": "TW",
+          "name": "西門金鋒魯肉飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4975895,
+          25.0351921
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T22:02:27Z",
+        "google_maps_url": "http://maps.google.com/?cid=2079387107042950557",
+        "location": {
+          "address": "108 台湾 Taipei City, Wanhua District, Tangbu Village, 和平西路三段182號",
+          "country_code": "TW",
+          "name": "艋舺清粥小菜（新地址）"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5211797,
+          25.0313264
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T21:59:53Z",
+        "google_maps_url": "http://maps.google.com/?cid=5981657659401771043",
+        "location": {
+          "address": "No. 30-1號, Jinhua St, Xinying Village, Zhongzheng District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "鼎元豆漿"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.6816480,
+          35.7085485
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T21:57:53Z",
+        "google_maps_url": "http://maps.google.com/?cid=982297493787908844",
+        "location": {
+          "address": "Nice Home, 101, ３丁目-１７-１９ 東中野 中野区 東京都 164-0003 日本",
+          "country_code": "JP",
+          "name": "粥家青藍"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5303534,
+          25.0282375
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:27:12Z",
+        "google_maps_url": "http://maps.google.com/?cid=12325440549452236006",
+        "location": {
+          "address": "No. 188-1號, Chaozhou St, Jin'an Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "手天品"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5303704,
+          25.0262472
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:26:29Z",
+        "google_maps_url": "http://maps.google.com/?cid=14220416684892591338",
+        "location": {
+          "address": "No. 186-1, Section 1, Heping E Rd, Longquan Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "温州街蘿卜糸餅達人"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5267896,
+          25.0412914
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:25:09Z",
+        "google_maps_url": "http://maps.google.com/?cid=11441465519960426927",
+        "location": {
+          "address": "No. 6, Section 2, Jinan Rd, Wenbei Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "巧之味手工水餃 済南店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5218590,
+          25.0294387
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:24:05Z",
+        "google_maps_url": "http://maps.google.com/?cid=14014734490597404021",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Xinying Village, Section 2, Hangzhou S Rd, 88號1樓",
+          "country_code": "TW",
+          "name": "劉媽媽飯糰"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5151079,
+          25.0569429
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:23:01Z",
+        "google_maps_url": "http://maps.google.com/?cid=1368020383064311790",
+        "location": {
+          "address": "No. 210號, Minsheng W Rd, Xingming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "古早味豆花"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5304500,
+          25.0506067
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:21:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=2909521482257962438",
+        "location": {
+          "address": "No. 19, Lane 90, Songjiang Rd, Xingya Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "梁記嘉義雞肉飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.8435143,
+          25.1081848
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-07T15:19:31Z",
+        "google_maps_url": "http://maps.google.com/?cid=13345226503456671184",
+        "location": {
+          "address": "No. 142號, Jishan St, Chongwen Village, Ruifang District, New Taipei City, 台湾 22448",
+          "country_code": "TW",
+          "name": "九份茶坊"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5304751,
+          25.0334600
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-06T13:23:57Z",
+        "google_maps_url": "http://maps.google.com/?cid=17505015565460920737",
+        "location": {
+          "address": "No. 204號, Section 2, Xinyi Rd, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "ICE MONSTER 永康店 永康氷館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5446329,
+          25.0418698
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-06T13:21:57Z",
+        "google_maps_url": "http://maps.google.com/?cid=3035400637813235181",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Guangwu Village, Section 4, Zhongxiao E Rd, 45號2 樓",
+          "country_code": "TW",
+          "name": "HOLLYWOOD STREET"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5468930,
+          25.0413640
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-06T13:21:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=5588125987214635912",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Ren'ai Village, Section 4, Zhongxiao E Rd, 112號2樓",
+          "country_code": "TW",
+          "name": "Shin Yeh Taiwanese Cuisine Zhongxiao Branch"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5445152,
+          25.0461678
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-06T13:20:13Z",
+        "google_maps_url": "http://maps.google.com/?cid=3845475555909579317",
+        "location": {
+          "address": "No. 39號, Section 1, Fuxing S Rd, Zhonglun Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "微風廣場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5468090,
+          25.0419403
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-02T21:49:54Z",
+        "google_maps_url": "http://maps.google.com/?cid=4648001195110043599",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Section 4, Zhongxiao E Rd, 71號B1",
+          "country_code": "TW",
+          "name": "Uni-PROSPERiTY"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.7464591,
+          25.1333098
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-02T21:49:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=6867935680164029881",
+        "location": {
+          "address": "No. 11號, Xin 4th Rd, Gangtong Village, Zhongzheng District, Keelung City, 台湾 20241",
+          "country_code": "TW",
+          "name": "PX MART Keelung Yi 2nd Store"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5122244,
+          25.0435558
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-02T21:46:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=10121639492998162678",
+        "location": {
+          "address": "No. 51-2號, Lane 22, Section 1, Wuchang St, Guangfu Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "城中市場"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.8434773,
+          25.1084215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-02T09:35:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=10616181578178881572",
+        "location": {
+          "address": "No. 31號, Shuqi Rd, Chongwen Village, Ruifang District, New Taipei City, 台湾 224",
+          "country_code": "TW",
+          "name": "海悦楼景観茶坊"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5092830,
+          25.0599660
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T12:42:33Z",
+        "google_maps_url": "http://maps.google.com/?cid=7279478927528857107",
+        "location": {
+          "address": "No. 240號, Section 1, Dihua St, 大同區 Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "夏樹甜品"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5098781,
+          25.0558505
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T12:37:29Z",
+        "google_maps_url": "http://maps.google.com/?cid=12848369508620509396",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, 大同區 Section 1, Dihua St, 82號2樓",
+          "country_code": "TW",
+          "name": "永樂春風茶館 Ing Lok Tshun Hong Formosa Tea"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5763261,
+          25.0506444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T12:29:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=1620885439612299098",
+        "location": {
+          "address": "No. 178號, Raohe St, Ciyou Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "御品元氷火湯円台北饒河店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5554005,
+          25.0302320
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T12:28:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=11202105771563939112",
+        "location": {
+          "address": "No. 31號, Alley 50, Lane 39, Tonghua St, Tonghua Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "御品元傳統手工元宵(湯圓)"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5542672,
+          25.0301412
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T12:10:41Z",
+        "google_maps_url": "http://maps.google.com/?cid=13429027959952006446",
+        "location": {
+          "address": "Linjiang St, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Linjiang Night Market"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5774891,
+          25.0508854
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T12:07:18Z",
+        "google_maps_url": "http://maps.google.com/?cid=4441131439049537270",
+        "location": {
+          "address": "Raohe St, Ciyou Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "饒河街観光夜市"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5098167,
+          25.0605090
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:35:38Z",
+        "google_maps_url": "http://maps.google.com/?cid=13401802750141420415",
+        "location": {
+          "address": "No. 106號, Liangzhou St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "琅茶 Wolf Tea 大稲埕店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5095886,
+          25.0592141
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:33:00Z",
+        "google_maps_url": "http://maps.google.com/?cid=7088864574157202679",
+        "location": {
+          "address": "No. 191號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Jade Boat 191"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5096810,
+          25.0584940
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:32:23Z",
+        "google_maps_url": "http://maps.google.com/?cid=9487922991208140859",
+        "location": {
+          "address": "No. 161號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "大華行"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5096231,
+          25.0580768
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:31:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=9076382283687558152",
+        "location": {
+          "address": "No. 166號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "金桔檸檬汁"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5098722,
+          25.0571397
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:31:11Z",
+        "google_maps_url": "http://maps.google.com/?cid=12609167036516744327",
+        "location": {
+          "address": "No. 109, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "廸化街 元太商行（禾慶、慶芳）GenkiShop - 台北 オーガニック ドライフルーツ水果乾、養生堅果、零食、南北雑貨 専売店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5103189,
+          25.0555450
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:29:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=30636815034815019",
+        "location": {
+          "address": "No. 19號, Yongchang St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "原味魯肉飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5104089,
+          25.0543197
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:28:44Z",
+        "google_maps_url": "http://maps.google.com/?cid=5755898422345061917",
+        "location": {
+          "address": "No. 20, Lane 233, Nanjing W Rd, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "永楽担仔麺"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5102536,
+          25.0546625
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:28:03Z",
+        "google_maps_url": "http://maps.google.com/?cid=4459247431442756653",
+        "location": {
+          "address": "No. 21號, Section 1, Dihua St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "林合発油飯店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5243504,
+          25.0884972
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:13:19Z",
+        "google_maps_url": "http://maps.google.com/?cid=16700031033317783849",
+        "location": {
+          "address": "No. 101, Jihe Rd, Yixin Village, Shilin District, Taipei City, 台湾 111",
+          "country_code": "TW",
+          "name": "士林夜市"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5262011,
+          25.0897687
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:08:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=8138026615997483628",
+        "location": {
+          "address": "No. 27號, Dabei Rd, Renyong Village, Shilin District, Taipei City, 台湾 111",
+          "country_code": "TW",
+          "name": "花蔵雪 手作雪氷"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5263425,
+          25.0894453
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:08:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=18277101184090461760",
+        "location": {
+          "address": "No. 38號, Xiaodong St, Renyong Village, Shilin District, Taipei City, 台湾 111",
+          "country_code": "TW",
+          "name": "Chung Chia Sheng Jian Bao"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5262097,
+          25.0881115
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-01T11:08:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=12064767592039110281",
+        "location": {
+          "address": "No. 口, Lane 101, Wenlin Rd, Renyong Village, Shilin District, Taipei City, 台湾 111",
+          "country_code": "TW",
+          "name": "郭家葱油餅"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5257861,
+          25.0883944
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-26T12:38:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=9896545889234983797",
+        "location": {
+          "address": "No. 1號, Anping St, Renyong Village, Shilin District, Taipei City, 台湾 111",
+          "country_code": "TW",
+          "name": "辛發亭"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-20T11:43:55Z",
+        "google_maps_url": "http://maps.google.com/?q=%E5%8F%B0%E5%8C%97%E9%A7%85+Zhongzheng+District,+Taipei+City,+%E5%8F%B0%E6%B9%BE+100&ftid=0x3442a9727d969f51:0xd0f3033a81203ed2",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5247060,
+          25.0362376
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-20T11:39:29Z",
+        "google_maps_url": "http://maps.google.com/?cid=4755095663094565699",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Wenxiang Village, 杭州南路一段139-3號",
+          "country_code": "TW",
+          "name": "青島豆漿店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5293583,
+          25.0440698
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:17:40Z",
+        "google_maps_url": "http://maps.google.com/?cid=17422499956913495153",
+        "location": {
+          "address": "No. 1號, Section 1, Bade Rd, Meihua Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "華山1914文化創意産業園区"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4986043,
+          25.0392193
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:16:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=17975734638609170553",
+        "location": {
+          "address": "108 台湾 Taipei City, Wanhua District, Huaxi St, 17之4號攤位153號",
+          "country_code": "TW",
+          "name": "Wang’s Broth Taipei"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5648681,
+          25.0332276
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:14:15Z",
+        "google_maps_url": "http://maps.google.com/?cid=10091626862641679651",
+        "location": {
+          "address": "110 台湾 Taipei City, Xinyi District, Xicun Village, Section 5, Xinyi Rd, No. 7號",
+          "country_code": "TW",
+          "name": "Taipei 101"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5243815,
+          25.0647640
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:07:01Z",
+        "google_maps_url": "http://maps.google.com/?cid=3959431277105058686",
+        "location": {
+          "address": "104 台湾 Taipei City, Zhongshan District, Heng'an Village, Lane 2, Nong'an St, 18號晴光市場27號",
+          "country_code": "TW",
+          "name": "嘉義鶏肉飯"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5241420,
+          25.0636698
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:04:08Z",
+        "google_maps_url": "http://maps.google.com/?cid=11992006360066030046",
+        "location": {
+          "address": "No. 28號, Lane 183, Section 2, Zhongshan N Rd, Heng'an Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "Huang Ji Braised Pork"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5294681,
+          25.0300494
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:02:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=2012842663185658568",
+        "location": {
+          "address": "No. 34號, Yongkang St, Yongkang Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "白水豆花 台北永康旗艦店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5107481,
+          25.0592921
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T15:01:03Z",
+        "google_maps_url": "http://maps.google.com/?cid=3577520202027328192",
+        "location": {
+          "address": "No. 21, Lane 210, Section 2, Yanping N Rd, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "佳興魚丸店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5190990,
+          25.0577242
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T14:54:22Z",
+        "google_maps_url": "http://maps.google.com/?cid=14700923174255328749",
+        "location": {
+          "address": "No. 2, Shuanglian St, Shuanglian Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "冰讃（ピンザン）"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5429975,
+          25.0409656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T14:49:39Z",
+        "google_maps_url": "http://maps.google.com/?cid=345482929943964166",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Yicun Village, Section 3, Zhongxiao E Rd, 300號B2",
+          "country_code": "TW",
+          "name": "鼎泰豊 復興店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5119956,
+          25.0598071
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T13:43:58Z",
+        "google_maps_url": "http://maps.google.com/?cid=4774160040677446026",
+        "location": {
+          "address": "No. 11號, Lane 49, Bao'an St, Yanping Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "秦境老倉庫"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5478145,
+          25.0361022
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T13:39:35Z",
+        "google_maps_url": "http://maps.google.com/?cid=17454725730573394846",
+        "location": {
+          "address": "No. 69號, Dongfeng St, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "福湾巧克力咖啡店 FuWan Chocolate Café"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5126185,
+          25.0445240
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-18T11:08:34Z",
+        "google_maps_url": "http://maps.google.com/?cid=4484066465894006333",
+        "location": {
+          "address": "No. 7號, Lane 46, Section 1, Chongqing S Rd, Guangfu Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "城中市場 老牌牛肉拉麵大王"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.2311579,
+          25.0804884
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-05-03T14:34:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=8116531685890568457",
+        "location": {
+          "address": "No. 9號, Hangzhan S Rd, Sanshi Village, Dayuan District, Taoyuan City, 台湾 33758",
+          "country_code": "TW",
+          "name": "台湾桃園国際空港"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5298854,
+          25.0325356
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-05-03T10:49:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=1411888043353857770",
+        "location": {
+          "address": "No. 2號, Lane 13, Yongkang St, Fuzhu Village, Da’an District, Taipei City, 台湾 106",
+          "country_code": "TW",
+          "name": "Sweedom"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5137457,
+          25.0601260
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-13T11:56:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=14723766877417263513",
+        "location": {
+          "address": "No. 193號, Section 2, Chongqing N Rd, Minquan Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Lin Hua Tai Tea"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-13T11:54:05Z",
+        "google_maps_url": "http://maps.google.com/?q=Section+1,+Dihua+St,+Datong+District,+Taipei+City,+%E5%8F%B0%E6%B9%BE+103&ftid=0x3442a915c7d73db9:0xb031aa4cebcf6cea",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-13T11:53:29Z",
+        "google_maps_url": "http://maps.google.com/?q=Yongkang+St,+Da%E2%80%99an+District,+Taipei+City,+%E5%8F%B0%E6%B9%BE+106&ftid=0x3442a983bf3ca4f9:0x52d54638cd5328d1",
+        "Comment": "この保存済みの場所の位置情報はありません"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5100371,
+          25.0559319
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-13T11:52:49Z",
+        "google_maps_url": "http://maps.google.com/?cid=13395954775787828210",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, Yongle Village, Section 1, Dihua St, 67號2樓",
+          "country_code": "TW",
+          "name": "南街得意"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5153641,
+          25.0566808
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T11:21:33Z",
+        "google_maps_url": "http://maps.google.com/?cid=11738230280794280116",
+        "location": {
+          "address": "Ningxia Rd, Xingming Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Taipei Ningxia Night Market"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5430572,
+          25.0433292
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T11:19:55Z",
+        "google_maps_url": "http://maps.google.com/?cid=4874241190967109050",
+        "location": {
+          "address": "106 台湾 Taipei City, Da’an District, Cheng'an Village, Lane 126, Section 1, Fuxing S Rd, 1號3樓",
+          "country_code": "TW",
+          "name": "丰居旅店-忠孝館"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5535967,
+          25.0472541
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T11:11:06Z",
+        "google_maps_url": "http://maps.google.com/?cid=1259173832195801115",
+        "location": {
+          "address": "No. 7-6, Yanji St, Jiren Village, Songshan District, Taipei City, 台湾 105",
+          "country_code": "TW",
+          "name": "秦小姐豆漿店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5248433,
+          25.0442333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T11:08:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=11496230489420672286",
+        "location": {
+          "address": "100 台湾 Taipei City, Zhongzheng District, Xingfu Village, Section 1, Zhongxiao E Rd, 108號2樓",
+          "country_code": "TW",
+          "name": "フーハンドウジャン"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5288669,
+          25.0630748
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T10:53:02Z",
+        "google_maps_url": "http://maps.google.com/?cid=5541067804233522019",
+        "location": {
+          "address": "No. 130號, Zhongyuan St, Xinfu Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "小品雅厨"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5255118,
+          25.0358986
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T10:35:50Z",
+        "google_maps_url": "http://maps.google.com/?cid=13999605312182144019",
+        "location": {
+          "address": "No. 12-1號, Lane 143, Section 1, Hangzhou S Rd, Wenxiang Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "小隠茶庵 東門店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5341300,
+          25.0642997
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T10:32:01Z",
+        "google_maps_url": "http://maps.google.com/?cid=7563437820315971352",
+        "location": {
+          "address": "No. 21號, Alley 30, Lane 135, Section 2, Minquan E Rd, 中山區 Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "軟食力 行天宮店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4985111,
+          35.8892886
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T01:25:00Z",
+        "google_maps_url": "http://maps.google.com/?cid=9120054190967658369",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市佐原イ３４０３−８",
+          "country_code": "JP",
+          "name": "芋パフェ専門店 金蜜堂 | 石田農園"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4969720,
+          35.8893931
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-10T15:20:29Z",
+        "google_maps_url": "http://maps.google.com/?cid=848913847334418128",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市イ５１１",
+          "country_code": "JP",
+          "name": "いなえ"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4985444,
+          35.8896190
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-10T15:07:10Z",
+        "google_maps_url": "http://maps.google.com/?cid=16971543399865852548",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市イ３４０６",
+          "country_code": "JP",
+          "name": "正上醤油店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4981094,
+          35.8887782
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-10T15:06:24Z",
+        "google_maps_url": "http://maps.google.com/?cid=8794052676843440522",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市佐原イ１９０１",
+          "country_code": "JP",
+          "name": "植田屋荒物店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4985686,
+          35.8887451
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-10T15:05:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=11137997429258155900",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市イ３３９８",
+          "country_code": "JP",
+          "name": "油茂製油"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4948272,
+          35.8890838
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-10T15:04:14Z",
+        "google_maps_url": "http://maps.google.com/?cid=182064255439741609",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市イ６２７",
+          "name": "東薫酒造㈱"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.4975760,
+          35.8874437
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-10T15:00:42Z",
+        "google_maps_url": "http://maps.google.com/?cid=9787125501907954031",
+        "location": {
+          "address": "日本、〒287-0003 千葉県香取市イ１８９４",
+          "country_code": "JP",
+          "name": "Brewery and Cheese伊能忠次郎商店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5215631,
+          25.0578795
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T13:37:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=6417488264390801375",
+        "location": {
+          "address": "No. 17號, Minsheng W Rd, Jiying Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "三五水餃"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5209069,
+          25.0584514
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T13:30:40Z",
+        "google_maps_url": "http://maps.google.com/?cid=4216115077127311000",
+        "location": {
+          "address": "No. 5-1, Lane 45, Minsheng W Rd, Jiying Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "雙連朝市"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5170891,
+          25.0454325
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T11:08:46Z",
+        "google_maps_url": "http://maps.google.com/?cid=6445711715801714111",
+        "location": {
+          "address": "No. 2號, Xuchang St, Liming Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "飯糰覇"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5195563,
+          25.0634790
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T08:47:53Z",
+        "google_maps_url": "http://maps.google.com/?cid=327345258502071464",
+        "location": {
+          "address": "No. 39號, Fushun St, Jiying Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "朱遊記小吃店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5303624,
+          25.0564063
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T08:45:16Z",
+        "google_maps_url": "http://maps.google.com/?cid=694526374424343264",
+        "location": {
+          "address": "No. 105號, Jilin Rd, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "阿城鵝肉"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5220376,
+          25.0437017
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T08:39:15Z",
+        "google_maps_url": "http://maps.google.com/?cid=6085922673212866287",
+        "location": {
+          "address": "No. 6之2號, Qingdao E Rd, Xingfu Village, Zhongzheng District, Taipei City, 台湾 100",
+          "country_code": "TW",
+          "name": "双月食品社 青島店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5243228,
+          25.0646399
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T08:34:51Z",
+        "google_maps_url": "http://maps.google.com/?cid=461920252275534704",
+        "location": {
+          "address": "No. 12號, Shuangcheng St, Heng'an Village, Zhongshan District, Taipei City, 台湾 10491",
+          "country_code": "TW",
+          "name": "鴻水餃牛肉麵"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5102839,
+          25.0543447
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:27:25Z",
+        "google_maps_url": "http://maps.google.com/?cid=3863522436486393582",
+        "location": {
+          "address": "No. 3號, Minle St, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "民樂旗魚米粉"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5219860,
+          25.0607910
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:24:07Z",
+        "google_maps_url": "http://maps.google.com/?cid=13165077509696739308",
+        "location": {
+          "address": "No. 2-7號, Lane 116, Section 2, Zhongshan N Rd, Jiying Village, Zhongshan District, Taipei City, 台湾 104",
+          "country_code": "TW",
+          "name": "Yu Cheng Beef Noodle Restaurant"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.4613211,
+          25.0287018
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:20:16Z",
+        "google_maps_url": "http://maps.google.com/?cid=16560816545461800401",
+        "location": {
+          "address": "No. 1號, Lane 56, Yumin St, Rencui Village, Banqiao District, New Taipei City, 台湾 220",
+          "country_code": "TW",
+          "name": "56巷口湯包"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5204943,
+          25.0578063
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:18:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=6792061407002984794",
+        "location": {
+          "address": "Lane 8, Wanquan St, Shuanglian Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "香滿園"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5095460,
+          25.0594450
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:13:36Z",
+        "google_maps_url": "http://maps.google.com/?cid=8755126155749496421",
+        "location": {
+          "address": "No. 203號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "Lee Rih Sheng"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5093829,
+          25.0594118
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:12:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=18190677341515419501",
+        "location": {
+          "address": "No. 220號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "富自山中"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5094350,
+          25.0590530
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:10:59Z",
+        "google_maps_url": "http://maps.google.com/?cid=1370686043260472319",
+        "location": {
+          "address": "No. 204號, Section 1, Dihua St, Dayou Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "高建桶店"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5097577,
+          25.0568201
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:10:20Z",
+        "google_maps_url": "http://maps.google.com/?cid=1270395766063355753",
+        "location": {
+          "address": "No. 388號, Minsheng W Rd, 大同區 Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "妙口四神湯 肉まん"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5105600,
+          25.0556325
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:09:33Z",
+        "google_maps_url": "http://maps.google.com/?cid=12557340672114974117",
+        "location": {
+          "address": "No. 40號, Lane 362, Minsheng W Rd, Yongle Village, Datong District, Taipei City, 台湾 103",
+          "country_code": "TW",
+          "name": "廸化街古早味蚵嗲"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.5118254,
+          25.0550292
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T07:08:32Z",
+        "google_maps_url": "http://maps.google.com/?cid=6168738102539717918",
+        "location": {
+          "address": "103 台湾 Taipei City, Datong District, 大同區 Section 2, Yanping N Rd, 41號1樓",
+          "country_code": "TW",
+          "name": "Taiwan Biyori"
+        }
+      },
+      "type": "Feature"
+    }
+  ]
+}
