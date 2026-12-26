@@ -293,11 +293,11 @@ function parseGoogleMapsUrl(rawUrl) {
     }
 
     // 1) ピン本体の座標 (!3dLAT!4dLNG) を最優先で抽出
-    const pinMatches = [...trimmed.matchAll(/!3d(-?\d+(?:\.\d+)?)!4d(-?\d+(?:\.\d+)?)/g)];
-    if (pinMatches.length > 0) {
-        const last = pinMatches[pinMatches.length - 1];
-        result.lat = parseFloat(last[1]);
-        result.lng = parseFloat(last[2]);
+    const pinRe = /!3d(-?\d+(?:\.\d+)?)!4d(-?\d+(?:\.\d+)?)/g;
+    let pinMatch;
+    while ((pinMatch = pinRe.exec(trimmed)) !== null) {
+        result.lat = parseFloat(pinMatch[1]);
+        result.lng = parseFloat(pinMatch[2]);
     }
 
     // 2) /@LAT,LNG 形式
@@ -713,16 +713,25 @@ window.handleMapsScriptError = function() {
 // ==========================================
 // 初期化
 // ==========================================
-document.addEventListener('DOMContentLoaded', () => {
-    userSavedSpots = loadUserSavedSpots();
-    updateSavedCountBadges();
-    initFilters();
-    initSearch();
-    initModal();
-    initImportModal();
+let appBooted = false;
+function bootApp() {
+    if (appBooted) return;
+    appBooted = true;
+    try { userSavedSpots = loadUserSavedSpots(); } catch (e) { console.error(e); }
+    try { updateSavedCountBadges(); } catch (e) { console.error(e); }
+    try { initFilters(); } catch (e) { console.error(e); }
+    try { initSearch(); } catch (e) { console.error(e); }
+    try { initModal(); } catch (e) { console.error(e); }
+    try { initImportModal(); } catch (e) { console.error(e); }
     // 地図の読み込みを待たず、厳選データ＋マイスポットを即座に表示
-    renderSpots(currentCategory);
-});
+    try { renderSpots(currentCategory); } catch (e) { console.error(e); }
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootApp);
+} else {
+    bootApp();
+}
 
 window.initMap = async function() {
     if (typeof google === 'undefined' || !google.maps) return;
@@ -838,8 +847,11 @@ async function renderSpots(category, options = {}) {
     const curated = getCuratedSpots(category);
     const cachedExtras = getCachedExtrasForCategory(category);
 
-    // マイスポットを先頭に、続いて厳選スポット、さらにPlaces補完スポットを重複排除マージ
-    const baseMerged = mergeSpots(userSpots, curated);
+    // マイスポットを先頭に、キュレーションデータは全件保持（マイスポットとの重複のみ除外）し、Places補完分を重複排除マージ
+    const dedupedCurated = userSpots.length > 0
+        ? curated.filter(c => !isDuplicatePlace(c, userSpots))
+        : curated;
+    const baseMerged = [...userSpots, ...dedupedCurated];
     const initialList = filterByKeyword(mergeSpots(baseMerged, cachedExtras), currentSearchQuery);
 
     drawSpotsAndMarkers(initialList, {
@@ -1275,6 +1287,7 @@ function openImportModal() {
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
 }
+window.openImportModal = openImportModal;
 
 function closeImportModal() {
     const modal = document.getElementById('import-modal');
@@ -1382,8 +1395,10 @@ function initImportModal() {
 }
 
 async function handleImportFiles(files) {
-    const taipeiOnly = document.getElementById('import-taipei-only')?.checked ?? true;
-    const defaultCategory = document.getElementById('import-default-category')?.value || 'saved';
+    const taipeiOnlyEl = document.getElementById('import-taipei-only');
+    const defaultCategoryEl = document.getElementById('import-default-category');
+    const taipeiOnly = taipeiOnlyEl ? taipeiOnlyEl.checked : true;
+    const defaultCategory = (defaultCategoryEl && defaultCategoryEl.value) || 'saved';
 
     setImportStatus('info', `<i class="ri-loader-4-line"></i> ${files.length}件のファイルを読み込んでいます...`);
 
