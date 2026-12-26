@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Taipei Trip - 台北観光ナビ</title>
     <!-- Seo Tags -->
-    <meta name="description" content="台北市内の高評価飲食店、ミシュラン、観光スポット、夜市を検索し、移動経路や便利な中国語フレーズを調べることができるWebサービス。">
+    <meta name="description" content="台北市内の高評価飲食店、ミシュラン、観光スポット、夜市、ショッピング、茶芸館を検索し、移動経路や便利な中国語フレーズを調べることができるWebサービス。">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
     <!-- Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
@@ -16,6 +16,9 @@
         <div class="header-inner">
             <h1 class="logo">TaipeiTrip 🇹🇼</h1>
             <p class="subtitle">あなただけの台北体験を見つけよう</p>
+            <button type="button" id="open-import-modal" class="header-import-btn">
+                <i class="ri-map-pin-add-line"></i> Googleマップの保存地点を追加
+            </button>
         </div>
     </header>
 
@@ -24,6 +27,10 @@
         <section class="category-filters">
             <button class="filter-btn active" data-filter="all">
                 <i class="ri-function-line"></i> すべて
+            </button>
+            <button class="filter-btn" data-filter="saved">
+                <i class="ri-star-fill"></i> マイスポット
+                <span id="saved-tab-count" class="tab-count" style="display:none;">0</span>
             </button>
             <button class="filter-btn" data-filter="highRated">
                 <i class="ri-star-smile-fill"></i> 高評価店
@@ -37,6 +44,12 @@
             <button class="filter-btn" data-filter="nightmarket">
                 <i class="ri-moon-cloudy-line"></i> 夜市
             </button>
+            <button class="filter-btn" data-filter="shopping">
+                <i class="ri-shopping-bag-3-fill"></i> ショッピング
+            </button>
+            <button class="filter-btn" data-filter="teahouse">
+                <i class="ri-cup-fill"></i> 茶芸館
+            </button>
         </section>
 
         <!-- Map Container -->
@@ -49,7 +62,20 @@
 
         <!-- List View -->
         <section class="list-section">
-            <h2 class="section-title"><i class="ri-map-pin-line"></i> お勧めスポット</h2>
+            <div class="list-header">
+                <h2 class="section-title">
+                    <i class="ri-map-pin-line"></i> お勧めスポット
+                    <span id="spot-count" class="spot-count"></span>
+                </h2>
+                <div class="search-box">
+                    <i class="ri-search-line"></i>
+                    <input type="text" id="spot-search" placeholder="店名・名物・エリアで絞り込み（例：小籠包、迪化街、猫空）" autocomplete="off">
+                    <button type="button" id="search-clear" class="search-clear" aria-label="検索をクリア" style="display:none;">
+                        <i class="ri-close-circle-fill"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="map-error-banner"></div>
             <div class="spot-list" id="spot-list">
                 <!-- Data injected by JS -->
             </div>
@@ -103,11 +129,159 @@
                         </button>
                     </div>
                 </div>
+
+                <div id="modal-user-actions" class="modal-user-actions" style="display:none;">
+                    <button type="button" id="modal-open-gmaps" class="user-action-btn gmaps-link-btn">
+                        <i class="ri-google-fill"></i> Googleマップで開く
+                    </button>
+                    <button type="button" id="modal-delete-spot" class="user-action-btn delete-spot-btn">
+                        <i class="ri-delete-bin-line"></i> マイスポットから削除
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Import / Add Saved Spots Modal -->
+    <div class="modal-overlay" id="import-modal">
+        <div class="modal-content import-modal-content">
+            <button class="modal-close" id="import-modal-close"><i class="ri-close-line"></i></button>
+            <div class="modal-header">
+                <h3 class="modal-title"><i class="ri-star-fill" style="color:#FFB703;"></i> Googleマップ保存地点の追加</h3>
+                <p class="import-subtitle">Googleマップのスター付き・行きたい場所リストを一括取込、または1件ずつ追加できます。</p>
+            </div>
+
+            <div class="import-tabs">
+                <button type="button" class="import-tab-btn active" data-tab="file">
+                    <i class="ri-file-upload-line"></i> ファイル一括取込
+                </button>
+                <button type="button" class="import-tab-btn" data-tab="manual">
+                    <i class="ri-add-circle-line"></i> URL・店名で追加
+                </button>
+            </div>
+
+            <!-- Tab 1: File Import (Google Takeout JSON / CSV / KML) -->
+            <div class="import-tab-panel active" id="tab-panel-file">
+                <div class="drop-zone" id="import-drop-zone">
+                    <i class="ri-upload-cloud-2-line drop-zone-icon"></i>
+                    <p class="drop-zone-title">ここにファイルをドロップ、またはクリックして選択</p>
+                    <p class="drop-zone-hint">対応形式: Google Takeout の <code>.json</code>（スター付き）、<code>.csv</code>（保存済みリスト）、Googleマイマップの <code>.kml</code>（複数選択可）</p>
+                    <input type="file" id="import-file-input" accept=".json,.geojson,.csv,.kml" multiple hidden>
+                </div>
+
+                <div class="import-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="import-taipei-only" checked>
+                        <span>台北・台湾北部（九份・淡水・桃園空港含む）の地点のみ自動で取り込む</span>
+                    </label>
+                    <div class="form-row-inline">
+                        <label for="import-default-category">登録カテゴリ:</label>
+                        <select id="import-default-category" class="form-select">
+                            <option value="saved">マイスポット（★保存済み）</option>
+                            <option value="highRated">高評価店</option>
+                            <option value="michelin">ミシュラン</option>
+                            <option value="tourist">観光スポット</option>
+                            <option value="nightmarket">夜市</option>
+                            <option value="shopping">ショッピング</option>
+                            <option value="teahouse">茶芸館</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="import-status" class="import-status" style="display:none;"></div>
+
+                <details class="takeout-guide">
+                    <summary><i class="ri-question-line"></i> Googleマップのスター付き・リストのエクスポート手順</summary>
+                    <ol>
+                        <li><a href="https://takeout.google.com/" target="_blank" rel="noopener">Google Takeout</a> を開き、「選択をすべて解除」をクリックします。</li>
+                        <li>リストの中から <strong>「保存済み」</strong>（行きたい場所・お気に入り等のCSV）や <strong>「マップ（マイプレイス）」</strong>（スター付きの <code>保存済みの場所.json</code>）にチェックを入れて「次のステップ」→「エクスポートを作成」を押します。</li>
+                        <li>届いたZIPファイルを解凍し、中の <code>.json</code> や <code>.csv</code> ファイルを上の枠にドラッグ＆ドロップしてください。</li>
+                        <li>Googleマイマップをお使いの場合は、マップのメニューから「KML/KMZ にエクスポート」した <code>.kml</code> ファイルもそのまま取り込めます。</li>
+                    </ol>
+                </details>
+
+                <div class="saved-manage-bar">
+                    <span id="saved-manage-count">登録済みマイスポット: 0件</span>
+                    <div class="saved-manage-actions">
+                        <button type="button" id="export-saved-btn" class="secondary-sm-btn">
+                            <i class="ri-download-line"></i> JSON保存
+                        </button>
+                        <button type="button" id="clear-saved-btn" class="danger-sm-btn">
+                            <i class="ri-delete-bin-line"></i> 全削除
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Manual / URL Add -->
+            <div class="import-tab-panel" id="tab-panel-manual">
+                <form id="manual-spot-form" class="manual-form">
+                    <div class="form-group">
+                        <label for="manual-url">GoogleマップのURL または 検索キーワード</label>
+                        <div class="url-lookup-row">
+                            <input type="text" id="manual-url" class="form-input" placeholder="https://www.google.com/maps/place/... または 店名">
+                            <button type="button" id="manual-lookup-btn" class="lookup-btn">
+                                <i class="ri-magic-line"></i> 自動入力
+                            </button>
+                        </div>
+                        <p id="manual-lookup-msg" class="field-hint">Googleマップで共有URLをコピーして貼り付けると、座標や店名を自動で読み取ります。</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="manual-name">スポット・お店の名前 <span class="required">*</span></label>
+                        <input type="text" id="manual-name" class="form-input" placeholder="例：阿城鵝肉 吉林店" required>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-group">
+                            <label for="manual-name-zh">繁体字名（タクシー提示用）</label>
+                            <input type="text" id="manual-name-zh" class="form-input" placeholder="例：阿城鵝肉">
+                        </div>
+                        <div class="form-group">
+                            <label for="manual-category">カテゴリ</label>
+                            <select id="manual-category" class="form-select">
+                                <option value="saved">マイスポット（★保存済み）</option>
+                                <option value="highRated">高評価店</option>
+                                <option value="michelin">ミシュラン</option>
+                                <option value="tourist">観光スポット</option>
+                                <option value="nightmarket">夜市</option>
+                                <option value="shopping">ショッピング</option>
+                                <option value="teahouse">茶芸館</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="manual-address">住所</label>
+                        <input type="text" id="manual-address" class="form-input" placeholder="例：台北市中山區吉林路105號">
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-group">
+                            <label for="manual-lat">緯度（自動入力可）</label>
+                            <input type="number" step="any" id="manual-lat" class="form-input" placeholder="25.0478">
+                        </div>
+                        <div class="form-group">
+                            <label for="manual-lng">経度（自動入力可）</label>
+                            <input type="number" step="any" id="manual-lng" class="form-input" placeholder="121.5319">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="manual-note">メモ・食べたいもの・買いたいもの</label>
+                        <textarea id="manual-note" class="form-textarea" rows="2" placeholder="例：燻製ガチョウ肉が絶品！予約していく"></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        <i class="ri-star-fill"></i> マイスポットに追加する
+                    </button>
+                </form>
             </div>
         </div>
     </div>
 
     <!-- Scripts -->
+    <script src="js/data.js"></script>
     <script src="app.js"></script>
 
     <!-- Google Maps API -->
