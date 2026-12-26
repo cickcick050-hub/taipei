@@ -537,3 +537,34 @@ header {
         align-items: center;
     }
 }
+
+/* --- Map Auth / Error Guide --- */
+.map-error-box {
+    background: #FFF5F5;
+    border: 1px solid #FFCDD2;
+    border-radius: 12px;
+    padding: 1.25rem;
+    color: #B71C1C;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+.map-error-box h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.map-error-box code {
+    background: rgba(0, 0, 0, 0.06);
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    word-break: break-all;
+}
+.map-error-box ol {
+    margin: 0.75rem 0 0 1.25rem;
+}
+.map-error-box li {
+    margin-bottom: 0.35rem;
+}
