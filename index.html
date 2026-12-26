@@ -9,77 +9,100 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
     <!-- Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261226d">
+    <link rel="stylesheet" href="style.css?v=20261226e">
 </head>
 <body>
     <header>
         <div class="header-inner">
-            <h1 class="logo">TaipeiTrip 🇹🇼</h1>
-            <p class="subtitle">あなただけの台北体験を見つけよう</p>
+            <div class="header-brand">
+                <h1 class="logo">TaipeiTrip 🇹🇼</h1>
+                <p class="subtitle">台北・淡水・九份・北投など台湾北部観光ナビ</p>
+            </div>
             <button type="button" id="open-import-modal" class="header-import-btn" onclick="window.openImportModal && window.openImportModal()">
                 <i class="ri-map-pin-add-line"></i> Googleマップの保存地点を追加
             </button>
         </div>
     </header>
 
-    <main>
-        <!-- Categories -->
-        <section class="category-filters">
-            <button class="filter-btn active" data-filter="all">
-                <i class="ri-function-line"></i> すべて
-            </button>
-            <button class="filter-btn" data-filter="saved">
-                <i class="ri-star-fill"></i> マイスポット
-                <span id="saved-tab-count" class="tab-count" style="display:none;">0</span>
-            </button>
-            <button class="filter-btn" data-filter="highRated">
-                <i class="ri-star-smile-fill"></i> 高評価店
-            </button>
-            <button class="filter-btn" data-filter="michelin">
-                <i class="ri-restaurant-2-fill"></i> ミシュラン
-            </button>
-            <button class="filter-btn" data-filter="tourist">
-                <i class="ri-camera-lens-fill"></i> 観光スポット
-            </button>
-            <button class="filter-btn" data-filter="nightmarket">
-                <i class="ri-moon-cloudy-line"></i> 夜市
-            </button>
-            <button class="filter-btn" data-filter="shopping">
-                <i class="ri-shopping-bag-3-fill"></i> ショッピング
-            </button>
-            <button class="filter-btn" data-filter="teahouse">
-                <i class="ri-cup-fill"></i> 茶芸館
-            </button>
-        </section>
-
-        <!-- Map Container -->
-        <section class="map-section">
-            <div id="map" class="map-container">
-                <div class="map-loading">マップを読み込んでいます...</div>
+    <main class="app-main">
+        <!-- Filters Toolbar (Area + Category) -->
+        <section class="filters-bar">
+            <div class="area-filters" id="area-filters" aria-label="地区フィルター">
+                <span class="filter-bar-label"><i class="ri-compass-3-line"></i> 地区</span>
+                <button class="area-btn active" data-area="all">全エリア</button>
+                <button class="area-btn" data-area="taipei">台北市内</button>
+                <button class="area-btn" data-area="tamsui">淡水</button>
+                <button class="area-btn" data-area="jiufen">九份・十分</button>
+                <button class="area-btn" data-area="beitou">北投・陽明山</button>
+                <button class="area-btn" data-area="keelung">基隆</button>
+                <button class="area-btn" data-area="maokong">猫空・深坑</button>
+                <button class="area-btn" data-area="wulai">烏来</button>
+                <button class="area-btn" data-area="newtaipei">板橋・鶯歌・三峡</button>
             </div>
 
+            <div class="category-filters" aria-label="カテゴリフィルター">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="ri-function-line"></i> すべて
+                </button>
+                <button class="filter-btn" data-filter="saved">
+                    <i class="ri-star-fill"></i> マイスポット
+                    <span id="saved-tab-count" class="tab-count" style="display:none;">0</span>
+                </button>
+                <button class="filter-btn" data-filter="highRated">
+                    <i class="ri-star-smile-fill"></i> 高評価店
+                </button>
+                <button class="filter-btn" data-filter="michelin">
+                    <i class="ri-restaurant-2-fill"></i> ミシュラン
+                </button>
+                <button class="filter-btn" data-filter="tourist">
+                    <i class="ri-camera-lens-fill"></i> 観光スポット
+                </button>
+                <button class="filter-btn" data-filter="nightmarket">
+                    <i class="ri-moon-cloudy-line"></i> 夜市
+                </button>
+                <button class="filter-btn" data-filter="shopping">
+                    <i class="ri-shopping-bag-3-fill"></i> ショッピング
+                </button>
+                <button class="filter-btn" data-filter="teahouse">
+                    <i class="ri-cup-fill"></i> 茶芸館
+                </button>
+            </div>
         </section>
 
-        <!-- List View -->
-        <section class="list-section">
-            <div class="list-header">
-                <h2 class="section-title">
-                    <i class="ri-map-pin-line"></i> お勧めスポット
-                    <span id="spot-count" class="spot-count"></span>
-                </h2>
-                <div class="search-box">
-                    <i class="ri-search-line"></i>
-                    <input type="text" id="spot-search" placeholder="店名・名物・エリアで絞り込み（例：小籠包、迪化街、猫空）" autocomplete="off">
-                    <button type="button" id="search-clear" class="search-clear" aria-label="検索をクリア" style="display:none;">
-                        <i class="ri-close-circle-fill"></i>
-                    </button>
+        <!-- Split Workspace: Map (Left) & Spot List (Right) -->
+        <div class="workspace-split">
+            <!-- Map Container -->
+            <section class="map-section">
+                <div id="map" class="map-container">
+                    <div class="map-loading">マップを読み込んでいます...</div>
                 </div>
-            </div>
-            <div id="map-error-banner"></div>
-            <div class="spot-list" id="spot-list">
-                <!-- Data injected by JS -->
-            </div>
-        </section>
+                <div class="map-floating-hint" id="map-floating-hint">
+                    <i class="ri-map-pin-line"></i> ピンをタップするとGoogleマップの写真・営業時間を表示
+                </div>
+            </section>
+
+            <!-- List View -->
+            <section class="list-section">
+                <div class="list-header">
+                    <h2 class="section-title">
+                        <i class="ri-map-pin-line"></i>
+                        <span id="list-area-heading">お勧めスポット</span>
+                        <span id="spot-count" class="spot-count"></span>
+                    </h2>
+                    <div class="search-box">
+                        <i class="ri-search-line"></i>
+                        <input type="text" id="spot-search" placeholder="店名・名物・地区で絞り込み（例：淡水、阿給、九份、小籠包）" autocomplete="off">
+                        <button type="button" id="search-clear" class="search-clear" aria-label="検索をクリア" style="display:none;">
+                            <i class="ri-close-circle-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div id="map-error-banner"></div>
+                <div class="spot-list" id="spot-list">
+                    <!-- Data injected by JS -->
+                </div>
+            </section>
+        </div>
     </main>
 
     <!-- Detail Modal -->
@@ -88,10 +111,16 @@
             <button class="modal-close" id="modal-close"><i class="ri-close-line"></i></button>
             <div class="modal-header">
                 <h3 id="modal-title" class="modal-title">スポット名</h3>
-                <span id="modal-category" class="category-badge">カテゴリ</span>
+                <div class="modal-badges">
+                    <span id="modal-category" class="category-badge">カテゴリ</span>
+                    <span id="modal-area" class="area-pill-badge">台北市内</span>
+                </div>
             </div>
             
             <div class="modal-body">
+                <!-- Google Maps Live Photo & Hours Block -->
+                <div id="modal-google-place-block" class="modal-google-block" style="display:none;"></div>
+
                 <!-- 運転手見せ用 中文カード -->
                 <div class="driver-card">
                     <p class="driver-hint">🚕 タクシー運転手に見せてください</p>
@@ -130,11 +159,11 @@
                     </div>
                 </div>
 
-                <div id="modal-user-actions" class="modal-user-actions" style="display:none;">
+                <div id="modal-user-actions" class="modal-user-actions">
                     <button type="button" id="modal-open-gmaps" class="user-action-btn gmaps-link-btn">
                         <i class="ri-google-fill"></i> Googleマップで開く
                     </button>
-                    <button type="button" id="modal-delete-spot" class="user-action-btn delete-spot-btn">
+                    <button type="button" id="modal-delete-spot" class="user-action-btn delete-spot-btn" style="display:none;">
                         <i class="ri-delete-bin-line"></i> マイスポットから削除
                     </button>
                 </div>
@@ -290,8 +319,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="data.js?v=20261226d"></script>
-    <script src="app.js?v=20261226d"></script>
+    <script src="data.js?v=20261226e"></script>
+    <script src="app.js?v=20261226e"></script>
 
     <!-- Google Maps API -->
     <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAWvciYWyk7pq90ptAxb-r4fyeCYtUU454&libraries=places&language=ja&loading=async&callback=initMap" onerror="window.handleMapsScriptError && window.handleMapsScriptError()"></script>
