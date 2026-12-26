@@ -971,9 +971,60 @@ header {
     color: var(--text-main);
 }
 
+.saved-manage-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.saved-source-detail {
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
 .saved-manage-actions {
     display: flex;
     gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.github-save-btn {
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border: none;
+    background: #24292F;
+    color: #FFFFFF;
+    transition: var(--transition);
+}
+.github-save-btn:hover {
+    background: #000000;
+    transform: translateY(-1px);
+}
+
+.github-persist-tip {
+    margin-top: 0.85rem;
+    padding: 0.85rem 1rem;
+    background: #F0F7FF;
+    border: 1px solid #CFE2FF;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    color: #1E3A5F;
+    line-height: 1.55;
+}
+
+.github-persist-tip code {
+    background: rgba(0, 0, 0, 0.07);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
 }
 
 .secondary-sm-btn,

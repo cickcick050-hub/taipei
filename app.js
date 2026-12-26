@@ -9,8 +9,13 @@ const CATEGORY_CONFIG = {
     teahouse:    { label: '茶芸館',       phraseType: 'teahouse',    color: '#00695C' }
 };
 
-// ユーザー保存スポット用 localStorage キー
+// ユーザー保存スポット用ストレージ設定
 const USER_SPOTS_STORAGE_KEY = 'taipeiTrip_userSpots_v1';
+const HIDDEN_REMOTE_IDS_KEY = 'taipeiTrip_hiddenRemoteIds_v1';
+const REMOTE_SPOTS_URL = 'saved-spots.json';
+const IDB_NAME = 'TaipeiTripDB';
+const IDB_STORE = 'kv';
+const IDB_KEY = 'userSpots';
 
 // 台北・台湾北部（九份・十分・淡水・基隆・桃園空港周辺含む）の緯度経度範囲
 const TAIPEI_BOUNDS = {
@@ -70,6 +75,9 @@ let currentActiveSpot = null;
 let mapAuthFailed = false;
 let currentRenderToken = 0;
 let userSavedSpots = [];
+let remoteSavedSpots = [];
+let hiddenRemoteIds = new Set();
+let lastStorageWarning = '';
 
 // カテゴリごとのPlaces API取得結果キャッシュ
 const placesCache = {};
@@ -138,8 +146,79 @@ function normalizeNameForDedup(name) {
 }
 
 // ==========================================
-// ユーザー保存スポット（localStorage管理）
+// ユーザー保存スポット（GitHub saved-spots.json + localStorage + IndexedDB 管理）
 // ==========================================
+function openSpotsDB() {
+    return new Promise((resolve, reject) => {
+        if (typeof indexedDB === 'undefined') {
+            reject(new Error('IndexedDB unavailable'));
+            return;
+        }
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = () => {
+            const db = req.result;
+            if (!db.objectStoreNames.contains(IDB_STORE)) {
+                db.createObjectStore(IDB_STORE);
+            }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+    });
+}
+
+async function idbSaveUserSpots(spots) {
+    try {
+        const db = await openSpotsDB();
+        await new Promise((resolve, reject) => {
+            const tx = db.transaction(IDB_STORE, 'readwrite');
+            tx.objectStore(IDB_STORE).put(spots, IDB_KEY);
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error);
+        });
+        db.close();
+        return true;
+    } catch (e) {
+        console.warn('IndexedDB save skipped:', e);
+        return false;
+    }
+}
+
+async function idbLoadUserSpots() {
+    try {
+        const db = await openSpotsDB();
+        const result = await new Promise((resolve, reject) => {
+            const tx = db.transaction(IDB_STORE, 'readonly');
+            const req = tx.objectStore(IDB_STORE).get(IDB_KEY);
+            req.onsuccess = () => resolve(req.result);
+            req.onerror = () => reject(req.error);
+        });
+        db.close();
+        return Array.isArray(result) ? result.filter(item => item && item.name) : [];
+    } catch (e) {
+        console.warn('IndexedDB load skipped:', e);
+        return [];
+    }
+}
+
+function loadHiddenRemoteIds() {
+    try {
+        const raw = localStorage.getItem(HIDDEN_REMOTE_IDS_KEY);
+        if (!raw) return new Set();
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? new Set(parsed) : new Set();
+    } catch (e) {
+        return new Set();
+    }
+}
+
+function saveHiddenRemoteIds() {
+    try {
+        localStorage.setItem(HIDDEN_REMOTE_IDS_KEY, JSON.stringify(Array.from(hiddenRemoteIds)));
+    } catch (e) {
+        console.warn('Failed to save hidden remote ids:', e);
+    }
+}
+
 function loadUserSavedSpots() {
     try {
         const raw = localStorage.getItem(USER_SPOTS_STORAGE_KEY);
@@ -154,16 +233,99 @@ function loadUserSavedSpots() {
 }
 
 function saveUserSavedSpots() {
+    lastStorageWarning = '';
+    let localOk = false;
     try {
         localStorage.setItem(USER_SPOTS_STORAGE_KEY, JSON.stringify(userSavedSpots));
+        localOk = true;
     } catch (e) {
-        console.error('Failed to save user spots:', e);
+        console.error('Failed to save user spots to localStorage:', e);
+        lastStorageWarning = 'ブラウザの簡易保存容量（localStorage）を超えたか制限されています。IndexedDBへの保存を試みますが、確実に残すため下の「GitHub用 saved-spots.json を保存」からGitHubへアップロードしてください。';
     }
+    idbSaveUserSpots(userSavedSpots);
     updateSavedCountBadges();
+    return localOk;
+}
+
+function isSameSavedRecord(a, b) {
+    if (a.id && b.id && a.id === b.id) return true;
+    if (a.googleMapsUrl && b.googleMapsUrl && a.googleMapsUrl === b.googleMapsUrl) return true;
+    const k1 = normalizeNameForDedup(a.name);
+    const k2 = normalizeNameForDedup(b.name);
+    if (k1 && k1 === k2) {
+        const hasA = typeof a.lat === 'number' && typeof a.lng === 'number';
+        const hasB = typeof b.lat === 'number' && typeof b.lng === 'number';
+        if (!hasA || !hasB || distanceMeters({ lat: a.lat, lng: a.lng }, { lat: b.lat, lng: b.lng }) < 120) {
+            return true;
+        }
+    }
+    return false;
+}
+
+// ブラウザ保存分 + GitHub(saved-spots.json)読込分を統合して返す
+function getAllActiveSavedRecords() {
+    const merged = [...userSavedSpots];
+    remoteSavedSpots.forEach(item => {
+        if (!item || !item.name) return;
+        if (hiddenRemoteIds.has(item.id)) return;
+        if (!merged.some(existing => isSameSavedRecord(existing, item))) {
+            merged.push(item);
+        }
+    });
+    return merged;
+}
+
+async function loadRemoteSavedSpots() {
+    if (window.location.protocol === 'file:') return;
+    try {
+        const res = await fetch(`${REMOTE_SPOTS_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const text = await res.text();
+        if (!text || !text.trim()) return;
+
+        const { items, isGeoJson } = parseJsonWithMeta(text, REMOTE_SPOTS_URL, 'saved');
+        let loaded = items;
+
+        // Google Takeoutの生GeoJSONをそのままsaved-spots.jsonに置いた場合は台北・台湾北部を自動抽出
+        if (isGeoJson) {
+            loaded = items.filter(item => {
+                if (item.lat !== null && item.lng !== null) {
+                    return isInTaipeiArea(item.lat, item.lng);
+                }
+                return looksLikeTaipeiText(`${item.name} ${item.address}`);
+            });
+        }
+
+        remoteSavedSpots = loaded.map((item, idx) => ({
+            id: item.id || `gh_${idx}_${normalizeNameForDedup(item.name).slice(0, 12)}`,
+            name: item.name.trim(),
+            nameZh: (item.nameZh || item.name).trim(),
+            category: CATEGORY_CONFIG[item.category] ? item.category : 'saved',
+            phraseType: item.phraseType || getPhraseTypeForCategory(item.category || 'saved'),
+            lat: typeof item.lat === 'number' && !Number.isNaN(item.lat) ? item.lat : null,
+            lng: typeof item.lng === 'number' && !Number.isNaN(item.lng) ? item.lng : null,
+            rating: item.rating || null,
+            reviews: item.reviews || 0,
+            description: (item.description || '').trim(),
+            specialty: (item.specialty || '').trim(),
+            address: (item.address || '').trim(),
+            googleMapsUrl: (item.googleMapsUrl || '').trim(),
+            sourceList: (item.sourceList || 'GitHub保存済み').trim(),
+            isFromRemote: true
+        }));
+
+        updateSavedCountBadges();
+        renderSpots(currentCategory, { skipApiFetch: true });
+    } catch (e) {
+        console.warn('saved-spots.json load skipped:', e);
+    }
 }
 
 function updateSavedCountBadges() {
-    const count = userSavedSpots.length;
+    const allSaved = getAllActiveSavedRecords();
+    const count = allSaved.length;
+    const remoteVisibleCount = remoteSavedSpots.filter(r => !hiddenRemoteIds.has(r.id)).length;
+
     const tabCountEl = document.getElementById('saved-tab-count');
     if (tabCountEl) {
         tabCountEl.textContent = count;
@@ -172,6 +334,10 @@ function updateSavedCountBadges() {
     const manageCountEl = document.getElementById('saved-manage-count');
     if (manageCountEl) {
         manageCountEl.textContent = `登録済みマイスポット: ${count}件`;
+    }
+    const sourceDetailEl = document.getElementById('saved-source-detail');
+    if (sourceDetailEl) {
+        sourceDetailEl.textContent = `（GitHub読込: ${remoteVisibleCount}件 / このブラウザ: ${userSavedSpots.length}件）`;
     }
 }
 
@@ -196,24 +362,36 @@ function normalizeUserSpot(item) {
         sourceList: item.sourceList || '',
         types: [],
         isCurated: false,
-        isUserSaved: true
+        isUserSaved: true,
+        isFromRemote: Boolean(item.isFromRemote)
     };
 }
 
 function getUserSpotsForCategory(category) {
+    const allSaved = getAllActiveSavedRecords();
     if (category === 'saved' || category === 'all') {
-        return userSavedSpots.map(normalizeUserSpot);
+        return allSaved.map(normalizeUserSpot);
     }
-    return userSavedSpots
+    return allSaved
         .filter(item => item.category === category)
         .map(normalizeUserSpot);
 }
 
 function deleteUserSpotById(id) {
+    let changed = false;
     const before = userSavedSpots.length;
     userSavedSpots = userSavedSpots.filter(item => item.id !== id);
     if (userSavedSpots.length !== before) {
         saveUserSavedSpots();
+        changed = true;
+    }
+    if (remoteSavedSpots.some(item => item.id === id)) {
+        hiddenRemoteIds.add(id);
+        saveHiddenRemoteIds();
+        updateSavedCountBadges();
+        changed = true;
+    }
+    if (changed) {
         renderSpots(currentCategory, { skipApiFetch: true });
     }
 }
@@ -222,33 +400,11 @@ function addUserSpotsBatch(newItems) {
     let added = 0;
     let skippedDup = 0;
 
-    const existingNormalized = userSavedSpots.map(normalizeUserSpot);
+    const existingRecords = getAllActiveSavedRecords();
 
     newItems.forEach(item => {
         if (!item || !item.name) return;
-        const candidate = normalizeUserSpot(item);
-        const dup = existingNormalized.some(existing => {
-            if (item.googleMapsUrl && existing.googleMapsUrl && item.googleMapsUrl === existing.googleMapsUrl) {
-                return true;
-            }
-            const k1 = normalizeNameForDedup(candidate.name);
-            const k2 = normalizeNameForDedup(existing.name);
-            if (k1 && k1 === k2) {
-                const c1 = getLatLngValues(candidate.geometry && candidate.geometry.location);
-                const c2 = getLatLngValues(existing.geometry && existing.geometry.location);
-                if (!c1 || !c2 || distanceMeters(c1, c2) < 120) {
-                    return true;
-                }
-            }
-            return false;
-        });
-
-        if (dup) {
-            skippedDup++;
-            return;
-        }
-
-        const record = {
+        const candidateRecord = {
             id: item.id || `user_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
             name: item.name.trim(),
             nameZh: (item.nameZh || item.name).trim(),
@@ -266,8 +422,14 @@ function addUserSpotsBatch(newItems) {
             createdAt: item.createdAt || new Date().toISOString()
         };
 
-        userSavedSpots.unshift(record);
-        existingNormalized.unshift(normalizeUserSpot(record));
+        const dup = existingRecords.some(existing => isSameSavedRecord(existing, candidateRecord));
+        if (dup) {
+            skippedDup++;
+            return;
+        }
+
+        userSavedSpots.unshift(candidateRecord);
+        existingRecords.unshift(candidateRecord);
         added++;
     });
 
@@ -407,21 +569,22 @@ function getSourceListNameFromFilename(fileName) {
         .replace(/^(Saved Places|保存済みの場所)$/i, 'スター付き（保存済みの場所）');
 }
 
-function parseGeoJsonOrBackupJson(text, fileName, defaultCategory) {
-    const parsed = JSON.parse(text);
+function parseJsonWithMeta(text, fileName, defaultCategory) {
+    const parsed = JSON.parse(text.replace(/^\uFEFF/, ''));
     const listName = getSourceListNameFromFilename(fileName);
     const items = [];
 
-    // 1) Google Takeout GeoJSON (Saved Places.json / 保存済みの場所.json)
+    // 1) Google Takeout GeoJSON (Saved Places.json / 保存済みの場所.json / ラベル付きの場所.json)
     if (parsed && parsed.type === 'FeatureCollection' && Array.isArray(parsed.features)) {
         parsed.features.forEach(feature => {
             if (!feature || typeof feature !== 'object') return;
             const props = feature.properties || {};
-            const loc = props.location || {};
+            const loc = props.location || props.Location || {};
             const geom = feature.geometry || {};
             let lat = null;
             let lng = null;
 
+            // 座標抽出①: geometry.coordinates ([lng, lat])
             if (Array.isArray(geom.coordinates) && geom.coordinates.length >= 2) {
                 const rawLng = Number(geom.coordinates[0]);
                 const rawLat = Number(geom.coordinates[1]);
@@ -431,18 +594,54 @@ function parseGeoJsonOrBackupJson(text, fileName, defaultCategory) {
                 }
             }
 
-            const googleMapsUrl = props['Google Maps URL'] || props.google_maps_url || props.url || '';
+            // 座標抽出②: properties.Location['Geo Coordinates'] / properties.location.geo_coordinates
+            if (lat === null) {
+                const geo = loc['Geo Coordinates'] || loc.geo_coordinates || props['Geo Coordinates'] || null;
+                if (geo && typeof geo === 'object') {
+                    const gLat = Number(geo.Latitude !== undefined ? geo.Latitude : geo.latitude);
+                    const gLng = Number(geo.Longitude !== undefined ? geo.Longitude : geo.longitude);
+                    if (!Number.isNaN(gLat) && !Number.isNaN(gLng) && !(gLat === 0 && gLng === 0)) {
+                        lat = gLat;
+                        lng = gLng;
+                    }
+                }
+            }
+
+            // 座標抽出③: Google Maps URL
+            const googleMapsUrl = props['Google Maps URL'] || props.google_maps_url || props.url || props.URL || '';
             const urlInfo = parseGoogleMapsUrl(googleMapsUrl);
             if (lat === null && urlInfo.lat !== null) {
                 lat = urlInfo.lat;
                 lng = urlInfo.lng;
             }
 
-            const name = (loc.name || props.Title || props.title || props.name || urlInfo.name || '').trim();
+            const name = String(
+                loc.name ||
+                loc['Business Name'] ||
+                loc.Name ||
+                props.Title ||
+                props.title ||
+                props.name ||
+                props.Name ||
+                urlInfo.name ||
+                ''
+            ).trim();
             if (!name) return;
 
-            const address = (loc.address || props.address || '').trim();
-            const comment = (props.Comment || props.comment || props.note || '').trim();
+            const address = String(
+                loc.address ||
+                loc.Address ||
+                props.address ||
+                props.Address ||
+                ''
+            ).trim();
+            const comment = String(
+                props.Comment ||
+                props.comment ||
+                props.note ||
+                props.Note ||
+                ''
+            ).trim();
 
             items.push({
                 name,
@@ -457,19 +656,26 @@ function parseGeoJsonOrBackupJson(text, fileName, defaultCategory) {
                 sourceList: listName
             });
         });
-        return items;
+        return { items, isGeoJson: true };
     }
 
-    // 2) 本アプリのバックアップJSON配列
-    if (Array.isArray(parsed)) {
-        parsed.forEach(entry => {
+    // 2) 本アプリのバックアップJSON配列 または { spots: [...] } オブジェクト
+    const arr = Array.isArray(parsed)
+        ? parsed
+        : (parsed && Array.isArray(parsed.spots) ? parsed.spots : null);
+
+    if (arr) {
+        arr.forEach(entry => {
             if (!entry || !entry.name) return;
+            const parsedLat = entry.lat !== null && entry.lat !== undefined && entry.lat !== '' ? Number(entry.lat) : null;
+            const parsedLng = entry.lng !== null && entry.lng !== undefined && entry.lng !== '' ? Number(entry.lng) : null;
             items.push({
+                id: entry.id || undefined,
                 name: entry.name,
                 nameZh: entry.nameZh || entry.name,
                 category: CATEGORY_CONFIG[entry.category] ? entry.category : defaultCategory,
-                lat: typeof entry.lat === 'number' ? entry.lat : null,
-                lng: typeof entry.lng === 'number' ? entry.lng : null,
+                lat: parsedLat !== null && !Number.isNaN(parsedLat) ? parsedLat : null,
+                lng: parsedLng !== null && !Number.isNaN(parsedLng) ? parsedLng : null,
                 rating: entry.rating || null,
                 reviews: entry.reviews || 0,
                 address: entry.address || '',
@@ -479,10 +685,14 @@ function parseGeoJsonOrBackupJson(text, fileName, defaultCategory) {
                 sourceList: entry.sourceList || listName
             });
         });
-        return items;
+        return { items, isGeoJson: false };
     }
 
-    throw new Error('対応していないJSON形式です（Google Takeoutの「保存済みの場所.json」または本アプリのバックアップJSONを選択してください）。');
+    throw new Error('対応していないJSON形式です（Google Takeoutの「保存済みの場所.json」または本アプリの「saved-spots.json」を選択してください）。');
+}
+
+function parseGeoJsonOrBackupJson(text, fileName, defaultCategory) {
+    return parseJsonWithMeta(text, fileName, defaultCategory).items;
 }
 
 function parseTakeoutCsv(text, fileName, defaultCategory) {
@@ -717,6 +927,7 @@ let appBooted = false;
 function bootApp() {
     if (appBooted) return;
     appBooted = true;
+    try { hiddenRemoteIds = loadHiddenRemoteIds(); } catch (e) { console.error(e); }
     try { userSavedSpots = loadUserSavedSpots(); } catch (e) { console.error(e); }
     try { updateSavedCountBadges(); } catch (e) { console.error(e); }
     try { initFilters(); } catch (e) { console.error(e); }
@@ -725,6 +936,21 @@ function bootApp() {
     try { initImportModal(); } catch (e) { console.error(e); }
     // 地図の読み込みを待たず、厳選データ＋マイスポットを即座に表示
     try { renderSpots(currentCategory); } catch (e) { console.error(e); }
+
+    // localStorageが空だった場合はIndexedDBから自動復元を試みる
+    if (userSavedSpots.length === 0) {
+        idbLoadUserSpots().then(restored => {
+            if (restored.length > 0 && userSavedSpots.length === 0) {
+                userSavedSpots = restored;
+                try { localStorage.setItem(USER_SPOTS_STORAGE_KEY, JSON.stringify(userSavedSpots)); } catch (e) {}
+                updateSavedCountBadges();
+                renderSpots(currentCategory, { skipApiFetch: true });
+            }
+        });
+    }
+
+    // GitHub(サーバー)上の saved-spots.json を自動読み込み
+    loadRemoteSavedSpots();
 }
 
 if (document.readyState === 'loading') {
@@ -1356,35 +1582,56 @@ function initImportModal() {
         });
     }
 
-    // JSONバックアップ出力
+    // GitHub永続保存用 saved-spots.json 出力
     const exportBtn = document.getElementById('export-saved-btn');
     if (exportBtn) {
         exportBtn.addEventListener('click', () => {
-            if (userSavedSpots.length === 0) {
-                setImportStatus('info', 'エクスポートできるマイスポットがまだありません。');
+            const allSaved = getAllActiveSavedRecords();
+            if (allSaved.length === 0) {
+                setImportStatus('info', '保存できるマイスポットがまだありません。先にGoogleマップのファイルを取り込むか、スポットを追加してください。');
                 return;
             }
-            const blob = new Blob([JSON.stringify(userSavedSpots, null, 2)], { type: 'application/json;charset=utf-8' });
+            const cleanExport = allSaved.map(item => ({
+                id: item.id,
+                name: item.name,
+                nameZh: item.nameZh || item.name,
+                category: item.category || 'saved',
+                phraseType: item.phraseType || getPhraseTypeForCategory(item.category || 'saved'),
+                lat: item.lat,
+                lng: item.lng,
+                rating: item.rating || null,
+                reviews: item.reviews || 0,
+                address: item.address || '',
+                description: item.description || '',
+                specialty: item.specialty || '',
+                googleMapsUrl: item.googleMapsUrl || '',
+                sourceList: item.sourceList || 'Googleマップ保存済み'
+            }));
+            const blob = new Blob([JSON.stringify(cleanExport, null, 2)], { type: 'application/json;charset=utf-8' });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = url;
-            a.download = `taipei-trip-myspots-${new Date().toISOString().slice(0, 10)}.json`;
+            a.download = 'saved-spots.json';
             document.body.appendChild(a);
             a.click();
             a.remove();
             URL.revokeObjectURL(url);
+            setImportStatus('success', `<strong>saved-spots.json</strong>（${cleanExport.length}件）をダウンロードしました！<br>このファイルをそのまま GitHub の <code>index.html</code> と同じ場所へアップロードすると、PC・スマホどちらから開いても永続的に読み込まれます。`);
         });
     }
 
-    // 全削除
+    // ブラウザ保存分の削除
     const clearBtn = document.getElementById('clear-saved-btn');
     if (clearBtn) {
         clearBtn.addEventListener('click', () => {
-            if (userSavedSpots.length === 0) return;
-            if (confirm(`登録済みのマイスポット（${userSavedSpots.length}件）をすべて削除しますか？`)) {
+            if (userSavedSpots.length === 0) {
+                setImportStatus('info', 'このブラウザに追加されたスポットはありません。（GitHubの saved-spots.json から読み込んだ分は GitHub 上のファイルを更新してください）');
+                return;
+            }
+            if (confirm(`このブラウザに保存したマイスポット（${userSavedSpots.length}件）を削除しますか？`)) {
                 userSavedSpots = [];
                 saveUserSavedSpots();
-                setImportStatus('info', 'すべてのマイスポットを削除しました。');
+                setImportStatus('info', 'このブラウザに保存されていたマイスポットを削除しました。');
                 renderSpots(currentCategory, { skipApiFetch: true });
             }
         });
@@ -1488,6 +1735,11 @@ async function handleImportFiles(files) {
     if (skippedOutside > 0) summaryParts.push(`台北エリア外をスキップ: ${skippedOutside}件`);
     if (skippedDup > 0) summaryParts.push(`重複をスキップ: ${skippedDup}件`);
     if (errors.length > 0) summaryParts.push(`エラー: ${errors.map(escapeHtml).join(' / ')}`);
+    if (lastStorageWarning) {
+        summaryParts.push(`<span style="color:#B71C1C;">⚠ ${escapeHtml(lastStorageWarning)}</span>`);
+    } else if (added > 0) {
+        summaryParts.push(`<small>※ PCやスマホでも消えずに共有するには、下の「GitHub用 saved-spots.json を保存」を押して GitHub にアップロードしてください。</small>`);
+    }
 
     setImportStatus(added > 0 ? 'success' : 'info', summaryParts.join('<br>'));
 

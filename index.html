@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
     <!-- Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261226c">
+    <link rel="stylesheet" href="style.css?v=20261226d">
 </head>
 <body>
     <header>
@@ -201,15 +201,24 @@
                 </details>
 
                 <div class="saved-manage-bar">
-                    <span id="saved-manage-count">登録済みマイスポット: 0件</span>
+                    <div class="saved-manage-info">
+                        <span id="saved-manage-count">登録済みマイスポット: 0件</span>
+                        <span id="saved-source-detail" class="saved-source-detail"></span>
+                    </div>
                     <div class="saved-manage-actions">
-                        <button type="button" id="export-saved-btn" class="secondary-sm-btn">
-                            <i class="ri-download-line"></i> JSON保存
+                        <button type="button" id="export-saved-btn" class="github-save-btn">
+                            <i class="ri-github-fill"></i> GitHub用 saved-spots.json を保存
                         </button>
                         <button type="button" id="clear-saved-btn" class="danger-sm-btn">
-                            <i class="ri-delete-bin-line"></i> 全削除
+                            <i class="ri-delete-bin-line"></i> ブラウザ分を削除
                         </button>
                     </div>
+                </div>
+
+                <div class="github-persist-tip">
+                    <p><strong><i class="ri-shield-check-line"></i> データを消えないように永続保存する方法（GitHub連携）</strong></p>
+                    <p>取り込んだ後に上の <strong>「GitHub用 saved-spots.json を保存」</strong> を押し、ダウンロードされた <code>saved-spots.json</code> を GitHub の <code>index.html</code> と同じ場所へアップロードしてください。次回からはPCでもスマホでも自動で読み込まれ、データが失われません。</p>
+                    <p style="margin-top:0.35rem; font-size:0.76rem; color:#6C757D;">※ Google Takeout の <code>保存済みの場所.json</code> を直接 <code>saved-spots.json</code> に名前変更して GitHub にアップしても自動読み込みされます。</p>
                 </div>
             </div>
 
@@ -281,8 +290,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="data.js?v=20261226c"></script>
-    <script src="app.js?v=20261226c"></script>
+    <script src="data.js?v=20261226d"></script>
+    <script src="app.js?v=20261226d"></script>
 
     <!-- Google Maps API -->
     <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAWvciYWyk7pq90ptAxb-r4fyeCYtUU454&libraries=places&language=ja&loading=async&callback=initMap" onerror="window.handleMapsScriptError && window.handleMapsScriptError()"></script>
